@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>adaptive — Design System MD</title>
+<meta name="description" content="Une couche d’intelligence de conception au-dessus de votre design system : des propriétés et des décisions sourcées, compilées en contexte pour les IA — pour générer de l’UI conforme ou auditer l’existant.">
+<meta property="og:title" content="adaptive — Design System MD">
+<meta property="og:description" content="Une couche d’intelligence de conception au-dessus de votre design system : des propriétés et des décisions sourcées, compilées en contexte pour les IA — pour générer de l’UI conforme ou auditer l’existant.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Design System MD">
+<meta property="og:url" content="https://sibylfounders.github.io/design-system-md-site/sujets/adaptive.html">
+<meta property="og:image" content="https://sibylfounders.github.io/design-system-md-site/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sibylfounders.github.io/design-system-md-site/assets/og-cover.png">
+<meta name="theme-color" content="#4F46E5">
+<link rel="canonical" href="https://sibylfounders.github.io/design-system-md-site/sujets/adaptive.html">
+<link rel="alternate" type="text/plain" title="llms.txt — index pour les IA" href="../llms.txt">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%226%22%20fill%3D%22%234F46E5%22%2F%3E%3Cpath%20d%3D%22M12%205%20l1.8%204.4%204.7%20.4%20-3.6%203.1%201.1%204.6%20-4-2.4%20-4%202.4%201.1-4.6%20L5.5%209.8%20l4.7-.4%20Z%22%20fill%3D%22%23FFFFFF%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/site.css"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sibylfounders.github.io/design-system-md-site/#site","name":"Design System MD","url":"https://sibylfounders.github.io/design-system-md-site/","inLanguage":"fr"},{"@type":"WebPage","@id":"https://sibylfounders.github.io/design-system-md-site/sujets/adaptive.html#page","url":"https://sibylfounders.github.io/design-system-md-site/sujets/adaptive.html","name":"adaptive — Design System MD","description":"Une couche d’intelligence de conception au-dessus de votre design system : des propriétés et des décisions sourcées, compilées en contexte pour les IA — pour générer de l’UI conforme ou auditer l’existant.","inLanguage":"fr","isPartOf":{"@id":"https://sibylfounders.github.io/design-system-md-site/#site"},"primaryImageOfPage":"https://sibylfounders.github.io/design-system-md-site/assets/og-cover.png"}]}</script></head>
+<body><div class="topbar-mobile"><button type="button" class="hamburger" aria-label="Ouvrir la navigation" aria-controls="nav-lateral" aria-expanded="false"><span></span><span></span><span></span></button><a class="topbar-titre" href="../index.html">Design System MD</a></div><div class="scrim-nav" hidden></div><div class="disposition"><nav class="lateral" id="nav-lateral" aria-label="Navigation principale"><a class="marque" href="../index.html">Design System MD</a><a href="../index.html" class="">Accueil</a><details class="nav-section nav-methode"><summary class="nav-repere"><span>Méthode</span></summary><div class="nav-directs"><a href="../pages/pourquoi.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="6" rx="2" fill="#4F46E5"/><rect x="4" y="13" width="16" height="6" rx="2" fill="#F2C744"/></svg> pourquoi</a><a href="../pages/process.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.4" fill="#4F46E5"/><circle cx="12" cy="12" r="2.4" fill="#F2C744"/><circle cx="19" cy="18" r="2.4" fill="#0891B2"/><path d="M5 6 L12 12 L19 18" stroke="#4F46E5" stroke-width="1.6" fill="none" opacity="0.45"/></svg> process</a><a href="../pages/tests.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="#daeee5"/><path d="M7.5 12.4 l2.7 2.7 5.6 -6.4" stroke="#31A06E" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> vérification</a></div></details><div class="nav-repere"><span>Core</span></div><details class="nav-groupe"><summary>Fondations</summary><a href="../sujets/border.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="#4F46E5" stroke-width="2.4"/><rect x="9" y="9" width="6" height="6" rx="1.8" fill="#31A06E"/></svg> border</a><a href="../sujets/color.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="9.5" r="5.5" fill="#EE7A66"/><circle cx="15.5" cy="9.5" r="5.5" fill="#31A06E"/><circle cx="12" cy="15.5" r="5.5" fill="#4F46E5"/></svg> color</a><a href="../sujets/elevation.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="15" height="10" rx="2.5" fill="#F2C744"/><rect x="3" y="10" width="15" height="10" rx="2.5" fill="#4F46E5"/><rect x="6.5" y="14" width="8" height="2" rx="1" fill="#FFFFFF"/></svg> elevation</a><a href="../sujets/grid.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="12" height="4" rx="1.7" fill="#4F46E5"/><rect x="4" y="10" width="16" height="4" rx="1.7" fill="#F2C744"/><rect x="2" y="15.5" width="20" height="4" rx="1.7" fill="#0891B2"/></svg> grid</a><a href="../sujets/iconography.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 l2.2 5.4 5.8 .5 -4.4 3.8 1.3 5.7 -4.9 -3 -4.9 3 1.3 -5.7 L4 8.9 l5.8 -.5 Z" fill="#F2C744"/><circle cx="19" cy="5" r="2" fill="#0891B2"/></svg> iconography</a><a href="../sujets/radius.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 v-5 a11 11 0 0 1 11 -11 h5" fill="none" stroke="#4F46E5" stroke-width="2.6" stroke-linecap="round"/><circle cx="15" cy="15" r="3" fill="#EE7A66"/><circle cx="15" cy="15" r="1.2" fill="#FFFFFF"/></svg> radius</a><a href="../sujets/spacing.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="7" height="14" rx="2" fill="#4F46E5"/><rect x="14" y="5" width="7" height="14" rx="2" fill="#F2C744"/><rect x="11" y="10.9" width="2" height="2.2" rx="1" fill="#111827"/></svg> spacing</a><a href="../sujets/typography.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="13" height="3.6" rx="1.6" fill="#4F46E5"/><rect x="7.6" y="4" width="3.8" height="16" rx="1.7" fill="#4F46E5"/><rect x="14.5" y="12" width="6.5" height="2.6" rx="1.3" fill="#E56998"/><rect x="14.5" y="16.8" width="4.5" height="2.6" rx="1.3" fill="#90cedc"/></svg> typography</a></details><details class="nav-groupe"><summary>Langages</summary><a href="../sujets/emotion.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3 2.5 11.2 11 13.4Z" fill="#bcb9f5"/><path d="M21.5 3 11 13.4 14.6 20Z" fill="#4F46E5"/><path d="M11 13.4 14.6 20 10.4 17.4Z" fill="#F2C744"/></svg> emotion</a><a href="../sujets/interaction.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="7" height="7" rx="2" fill="#4F46E5"/><rect x="14.5" y="4" width="7" height="7" rx="2" fill="#F2C744"/><rect x="8.5" y="14" width="7" height="7" rx="2" fill="#0891B2"/><path d="M9.5 7.5h5M18 11v3M12 11v3" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/></svg> interaction</a><a href="../sujets/motion.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="15.5" cy="12" r="6.2" fill="#4F46E5"/><path d="M14 9.4 l4.2 2.6 -4.2 2.6 Z" fill="#FFFFFF"/><rect x="2" y="7.6" width="7" height="2.2" rx="1.1" fill="#F2C744"/><rect x="4.5" y="11.9" width="4.5" height="2.2" rx="1.1" fill="#0891B2"/><rect x="2" y="16.2" width="7" height="2.2" rx="1.1" fill="#bcb9f5"/></svg> motion</a><a href="../sujets/voice.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="4.2" fill="#bcb9f5"/><path d="M7.5 14.5 L7.5 20 L13 15 Z" fill="#bcb9f5"/><circle cx="9" cy="10" r="1.5" fill="#4F46E5"/><circle cx="12" cy="10" r="1.5" fill="#F2C744"/><circle cx="15" cy="10" r="1.5" fill="#0891B2"/></svg> voice</a></details><details class="nav-groupe" open><summary>Principes</summary><a href="../sujets/accessibility.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="#bcb9f5"/><circle cx="12" cy="6.3" r="1.85" fill="#4F46E5"/><path d="M5.4 9.2 h13.2" stroke="#4F46E5" stroke-width="1.9" stroke-linecap="round"/><path d="M12 8.4 V14 M12 14 L8.7 19.4 M12 14 L15.3 19.4" stroke="#4F46E5" stroke-width="1.9" stroke-linecap="round" fill="none"/><circle cx="19" cy="5" r="2" fill="#F2C744"/></svg> accessibility</a><a href="../sujets/adaptive.html" class="actif"><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="8" height="14" rx="2.5" fill="#bcb9f5" stroke="#4F46E5" stroke-width="1.5"/><rect x="13" y="5" width="9" height="14" rx="2.5" fill="#bcb9f5" stroke="#0891B2" stroke-width="1.5"/><rect x="4" y="8" width="4" height="2" rx="1" fill="#4F46E5"/><rect x="15" y="8" width="5" height="2" rx="1" fill="#0891B2"/><rect x="15" y="12" width="5" height="4" rx="1.5" fill="#F2C744"/></svg> adaptive</a><a href="../sujets/cognitive-load.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="7.2" fill="#4F46E5"/><path d="M6.2 12.2l2 2 3.6-4.2" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="17.6" y="5" width="4.2" height="4.2" rx="1.2" fill="#bcb9f5"/><rect x="17.6" y="11" width="4.2" height="4.2" rx="1.2" fill="#bcb9f5"/><rect x="17.6" y="17" width="4.2" height="4.2" rx="1.2" fill="#F2C744"/></svg> cognitive-load</a><a href="../sujets/laws.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="3.7" r="1.9" fill="#F2C744"/><rect x="11" y="4.4" width="2" height="14.2" rx="1" fill="#4F46E5"/><rect x="4" y="5.3" width="16" height="2.1" rx="1.05" fill="#4F46E5"/><rect x="7.5" y="18.4" width="9" height="2.4" rx="1.2" fill="#4F46E5"/><path d="M4 6.4 L2 10 M4 6.4 L6 10 M20 6.4 L18 10 M20 6.4 L22 10" stroke="#111827" stroke-width="1" stroke-linecap="round" opacity="0.55"/><path d="M1.6 10 a2.9 2.4 0 0 0 5.8 0 Z" fill="#F2C744"/><path d="M16.6 10 a2.9 2.4 0 0 0 5.8 0 Z" fill="#0891B2"/></svg> laws</a><a href="../sujets/performance.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13.5" cy="12" r="7.5" fill="#bcb9f5"/><path d="M13.5 7.2V12l3.2 2.2" stroke="#4F46E5" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="1.5" y="8" width="6" height="2" rx="1" fill="#F2C744"/><rect x="3" y="12" width="4.5" height="2" rx="1" fill="#0891B2"/><rect x="1.5" y="16" width="6" height="2" rx="1" fill="#4F46E5" opacity="0.5"/></svg> performance</a></details><div class="nav-repere"><span>Application</span></div><details class="nav-groupe"><summary>Composants</summary><a href="../sujets/alert.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" fill="#bcb9f5"/><rect x="2" y="5" width="4.5" height="14" rx="2.2" fill="#EE7A66"/><circle cx="11" cy="12" r="2" fill="#F2C744"/><rect x="15" y="10.8" width="5" height="2.4" rx="1.2" fill="#111827" opacity="0.45"/></svg> alert</a><a href="../sujets/button.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="8.5" width="20" height="10" rx="5" fill="#4F46E5"/><rect x="8" y="12.5" width="8" height="2" rx="1" fill="#FFFFFF"/><path d="M18.6 2.6 l1 2.1 2.1 1 -2.1 1 -1 2.1 -1 -2.1 -2.1 -1 2.1 -1 Z" fill="#F2C744"/></svg> button</a><a href="../sujets/card.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3" fill="#bcb9f5"/><path d="M4 6 a3 3 0 0 1 3-3 h10 a3 3 0 0 1 3 3 v5 H4 Z" fill="#4F46E5"/><circle cx="16.6" cy="11" r="2.6" fill="#31A06E"/><rect x="7" y="14.5" width="10" height="2" rx="1" fill="#111827" opacity="0.5"/><rect x="7" y="17.8" width="6" height="2" rx="1" fill="#111827" opacity="0.3"/></svg> card</a><a href="../sujets/input.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="3" fill="#bcb9f5"/><rect x="5.5" y="10" width="2.2" height="4" rx="1.1" fill="#4F46E5"/><circle cx="17.8" cy="12" r="1.7" fill="#E56998"/></svg> input</a><a href="../sujets/link.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 14.8l-1.4 1.4a4 4 0 0 1-5.7-5.7l3.2-3.2A4 4 0 0 1 11 7" fill="none" stroke="#4F46E5" stroke-width="2.2" stroke-linecap="round"/><path d="M14.8 9.2l1.4-1.4a4 4 0 0 1 5.7 5.7l-3.2 3.2A4 4 0 0 1 13 17" fill="none" stroke="#0891B2" stroke-width="2.2" stroke-linecap="round"/><path d="M8.5 12h7" stroke="#F2C744" stroke-width="2.2" stroke-linecap="round"/></svg> link</a><a href="../sujets/toast.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="9" rx="4.5" fill="#111827" opacity="0.18" transform="translate(1.5,2)"/><rect x="3" y="9" width="16" height="9" rx="4.5" fill="#4F46E5"/><circle cx="7.3" cy="13.4" r="2.1" fill="#31A06E"/><path d="M6.5 13.4l.6.6 1.1-1.3" stroke="#FFFFFF" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="12.6" width="6" height="1.7" rx="0.85" fill="#FFFFFF" opacity="0.85"/></svg> toast</a></details><details class="nav-groupe"><summary>Patterns</summary><a href="../sujets/collection.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="8.6" height="7" rx="1.8" fill="#4F46E5"/><rect x="12.9" y="4" width="8.6" height="7" rx="1.8" fill="#bcb9f5"/><rect x="2.5" y="13" width="8.6" height="7" rx="1.8" fill="#bcb9f5"/><rect x="12.9" y="13" width="8.6" height="7" rx="1.8" fill="#F2C744"/></svg> collection</a><a href="../sujets/form.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="5" rx="2" fill="#bcb9f5"/><rect x="3" y="10" width="18" height="5" rx="2" fill="#bcb9f5"/><rect x="3" y="17" width="10" height="5" rx="2.5" fill="#4F46E5"/><path d="M16.5 18.5 l1.6 2 2.9 -3.4" stroke="#31A06E" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> form</a></details><details class="nav-groupe"><summary>Flows</summary><a href="../sujets/creation-compte.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="#bcb9f5"/><circle cx="9" cy="10.5" r="2.6" fill="#4F46E5"/><path d="M4.7 17.5c0-2.4 1.9-4 4.3-4s4.3 1.6 4.3 4z" fill="#4F46E5" opacity="0.5"/><path d="M16.4 8.4v5.4M13.7 11.1h5.4" stroke="#31A06E" stroke-width="2.1" stroke-linecap="round"/></svg> creation-compte</a></details><div class="nav-bas"><a href="../pages/installation.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 v9" stroke="#4F46E5" stroke-width="2.4" stroke-linecap="round"/><path d="M8 9.5 l4 4 4-4" fill="none" stroke="#4F46E5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 15.5 v3 a2 2 0 0 0 2 2 h11 a2 2 0 0 0 2-2 v-3" fill="none" stroke="#F2C744" stroke-width="2.4" stroke-linecap="round"/></svg> installer</a><a href="../pages/tokens.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9.5" r="4.2" fill="#4F46E5"/><circle cx="16" cy="9.5" r="4.2" fill="#0891B2"/><circle cx="12" cy="16" r="4.2" fill="#F2C744"/></svg> tokens</a><a href="../pages/blog.html" class=""><svg class="ico ico-nav" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="#bcb9f5"/><rect x="6.2" y="7" width="7" height="7" rx="1.6" fill="#4F46E5"/><rect x="15" y="7.4" width="3" height="2.2" rx="1.1" fill="#F2C744"/><rect x="15" y="11.4" width="3" height="2.2" rx="1.1" fill="#0891B2"/><rect x="6.2" y="16" width="11.6" height="2.2" rx="1.1" fill="#111827" opacity="0.4"/></svg> blog</a></div></nav><main class="large"><h1 class="titre-sujet"><span class="ico-titre"><svg class="ico" width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="8" height="14" rx="2.5" fill="#bcb9f5" stroke="#4F46E5" stroke-width="1.5"/><rect x="13" y="5" width="9" height="14" rx="2.5" fill="#bcb9f5" stroke="#0891B2" stroke-width="1.5"/><rect x="4" y="8" width="4" height="2" rx="1" fill="#4F46E5"/><rect x="15" y="8" width="5" height="2" rx="1" fill="#0891B2"/><rect x="15" y="12" width="5" height="4" rx="1.5" fill="#F2C744"/></svg></span><span>adaptive</span><span class="badge badge-nature">Principe</span></h1>
+  <p class="meta-sujet">UX v1.1.0 · UI v1.1.0 · mis à jour 2026-07-20 · confiance globale : <span class="badge conf-2">established</span></p>
+  <div class="onglets" role="tablist" aria-label="Volets du sujet"><a role="tab" id="tab-essentiel" href="#essentiel" data-onglet="essentiel" aria-controls="essentiel" aria-selected="true" tabindex="0">L’essentiel</a><a role="tab" id="tab-cas" href="#cas" data-onglet="cas" aria-controls="cas" aria-selected="false" tabindex="-1">Cas d’usage</a><a role="tab" id="tab-ui" href="#ui" data-onglet="ui" aria-controls="ui" aria-selected="false" tabindex="-1">Spécifications</a><a role="tab" id="tab-decisions" href="#decisions" data-onglet="decisions" aria-controls="decisions" aria-selected="false" tabindex="-1">Évolution</a></div>
+  <div class="panneaux panneaux-sujet"><section class="panneau prose" id="essentiel" role="tabpanel" aria-labelledby="tab-essentiel"><div class="manifeste-sujet"><div class="manifeste-texte"><span class="kicker">La question UX · <span class="nom-sujet">adaptive</span></span><div class="question-ux">Comment un composant reste-t-il juste dans une page large, une sidebar étroite ou une modale ?</div><p class="question-detail">La page répond à la fenêtre ; le composant répond à l’espace réel de son conteneur. Les états compact, regular et expanded remplacent les étiquettes mobile, tablette et desktop quand la décision appartient au composant.</p></div><div class="manifeste-animation" aria-hidden="true"><span class="orbite orbite-a"></span><span class="orbite orbite-b"></span><span class="pilule pilule-a"></span><span class="pilule pilule-b"></span><span class="pilule pilule-c"></span><span class="manifeste-icone"><svg class="ico" width="76" height="76" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="8" height="14" rx="2.5" fill="#bcb9f5" stroke="#4F46E5" stroke-width="1.5"/><rect x="13" y="5" width="9" height="14" rx="2.5" fill="#bcb9f5" stroke="#0891B2" stroke-width="1.5"/><rect x="4" y="8" width="4" height="2" rx="1" fill="#4F46E5"/><rect x="15" y="8" width="5" height="2" rx="1" fill="#0891B2"/><rect x="15" y="12" width="5" height="4" rx="1.5" fill="#F2C744"/></svg></span></div></div>
+  <div class="contribution-ia"><div class="contribution-ligne"><div><span class="kicker">Contribution à l’IA</span><b>RULES-adaptive.md</b><p>Les décisions de ce sujet, compilées en contexte ciblé.</p></div><div class="contribution-actions"><button type="button" class="btn-copier" data-bundle="bundle-adaptive">Copier</button></div></div><details class="accordeon contribution-lire"><summary><span>Lire RULES-adaptive.md</span></summary><div class="accordeon-corps"><pre class="contribution-source">---
+sujet: adaptive
+type: principe
+resume: &quot;Architecture adaptative : la page répond au viewport et à l'environnement ; le composant réutilisable répond à l'espace réel de son conteneur&quot;
+requires: []
+selon-contexte: []
+---
+# RULES — Principe adaptatif (compilé, condensé)
+
+&gt; Généré depuis `principles/adaptive/ADAPTIVE-UX.md` (v1.1.0) et `ADAPTIVE-UI.md` (v1.1.0).
+&gt; La source fait autorité. Ne pas éditer à la main.
+
+## Principe
+
+- **La fenêtre définit la page ; le conteneur définit le composant.**
+- Structure globale, navigation et régions de page → viewport / layout global.
+- Disposition, densité et divulgation internes d'un composant réutilisable → espace réellement
+  disponible dans son conteneur.
+- Préférences et capacités (`prefers-reduced-motion`, `forced-colors`, impression, couleur,
+  hover/pointer) → Media Queries.
+
+## Choix du mécanisme
+
+| Cause | Outil |
+|---|---|
+| largeur disponible du composant | Size Container Query |
+| structure globale de la page | Media Query ou layout fluide |
+| préférence / capacité | Media Query |
+| retour à la ligne suffisant | Grid/Flex et tailles intrinsèques, sans seuil |
+
+- Container Query par défaut seulement quand la largeur du composant **cause un changement d'état**.
+- Ne pas remplacer un layout intrinsèque qui fonctionne par des seuils.
+
+## États et seuils
+
+- Noms : `compact`, `regular`, `expanded` — jamais mobile/tablet/desktop.
+- Seuil dérivé du contenu : basculer quand labels, actions ou structure cessent de tenir, pas à un
+  breakpoint d'appareil copié.
+- Les seuils peuvent différer entre composants. Limiter leur nombre aux changements structurels réels.
+- CSS de base = plus petit état viable ; les états plus riches sont une amélioration progressive.
+
+## Ce qui peut changer
+
+- disposition interne, densité, espacements, informations secondaires, regroupement accessible
+  d'actions secondaires ;
+- longueur d'un libellé seulement si une alternative validée et un nom accessible complet existent.
+
+## Ce qui ne change jamais
+
+- nature de l'action/navigation, priorité réelle, information nécessaire pour décider, nom
+  accessible, risque, erreur ou obligation légale ;
+- ordre DOM si l'ordre de lecture ou de focus se dégrade ;
+- disponibilité d'une fonction essentielle.
+
+## Implémentation
+
+```css
+.region {
+  container-type: inline-size;
+  container-name: component-region;
+}
+
+@container component-region (min-width: 30rem) {
+  .component { /* état regular/expanded */ }
+}
+```
+
+- Préférer `inline-size` quand seule la largeur logique pilote.
+- Nommer le conteneur en cas d'imbrication.
+- Seuil dans le fichier du composant, avec sa justification ; pas de breakpoint global supplémentaire.
+- Ne pas exposer une prop React si CSS peut calculer l'état à partir de l'espace.
+
+## Tests obligatoires
+
+- même viewport, conteneur étroit puis large ;
+- contenu court, long et traduit ; zoom et texte accru ;
+- juste avant/sur/après chaque seuil ;
+- clavier, toucher, sans hover ; focus et valeur conservés après bascule ;
+- conteneurs imbriqués ; état compact utilisable sans règles `@container`.
+</pre></div></details></div><script type="text/plain" id="bundle-adaptive">&lt;!-- dist/CLAUDE.md — protocole de consommation --&gt;
+
+# Design System MD — routeur de consommation IA
+
+&gt; Généré par `tools/genere-routeur.js` — ne pas éditer à la main (frontmatters des RULES-* + table INTENTIONS du script font foi).
+&gt; Deux modes : **build** (générer ou modifier de l'UI conforme — § Protocole) et **audit** (confronter une interface existante aux règles — § Mode audit).
+&gt; Socle toujours chargé (les deux modes) : ce fichier + RULES-accessibility + RULES-interaction + RULES-adaptive + RULES-cognitive-load + RULES-performance. Tout le reste se charge à la demande, via les deux tables ci-dessous.
+
+## Protocole (mode build)
+
+Pour « audite cet écran / ce parcours » : saute directement au § **Mode audit** plus bas — le protocole ci-dessous décrit le build.
+
+1. Identifie l'intention du build dans la table « Intentions → bundle » et charge **uniquement** les fichiers du bundle, plus `tokens.yaml` — le contrat de valeurs du mode build, jamais chargé en mode audit. Plusieurs intentions dans la même demande (ex. un dashboard avec un formulaire de filtre) → union des bundles.
+2. Intention absente de la table : décompose la demande en sujets (table « Sujets ») et charge chaque sujet concerné + sa colonne « Charger avec ». La colonne « Selon contexte » dit quoi ajouter si la situation décrite se présente réellement dans le build.
+3. Retouche d'un composant isolé (« ajoute un bouton », « corrige ce champ ») : le RULES du composant seul + « Charger avec » — pas de bundle, sauf si la retouche touche explicitement une fondation, un langage ou un principe.
+4. Retouche d'une fondation (« resserre les espacements »), d'un langage (« change la manière dont les actions se signalent ») ou d'un principe (« change la stratégie adaptative ») : charge le RULES concerné.
+5. Sujet non couvert par le système (modale, table, navigation, datepicker…) : **stoppe et remonte** — ne l'improvise pas à partir des règles voisines.
+6. Jamais de valeur codée en dur : toute propriété visuelle référence un token de `tokens.yaml`. Token manquant → remonte.
+7. Si la couche `atelier/` est présente, ne la lis JAMAIS pendant un build — ce dossier en est la compilation à jour. N'édite jamais les fichiers de ce dossier à la main (exception consommateur : les valeurs de `tokens.yaml`, jamais ses noms).
+8. Si une décision de design se pose au lieu d'être tranchée par une règle (choix de style ou de tone, niveau de friction, wording d'un label, conflit apparent, cas absent des RULES) : stoppe, expose les options, attends l'arbitrage. Les lignes CONFIANCE calibrent la vitesse de remontée (établi &gt; convergence &gt; cas isolé &gt; non formalisé — plus c'est faible, plus tu remontes vite).
+9. Une extension (type « extension » dans la table des sujets, ex. `form-multi-step`) ne se charge **jamais** par défaut avec son sujet parent — uniquement quand la situation qu'elle nomme se présente réellement dans la demande (étapes, validation asynchrone, champs conditionnels, autosave, erreurs serveur détaillées, données sensibles, succès partiel). Charge le sujet parent en premier, l'extension en complément ciblé.
+10. **Socle universel** : `RULES-accessibility`, `RULES-interaction`, `RULES-adaptive`, `RULES-cognitive-load` et `RULES-performance` sont déjà chargés pour toute intention. Ils posent respectivement le principe d'accessibilité, le langage d'interaction, le principe adaptatif, le contrat de charge cognitive et le contrat des attentes (performance perçue). Ne jamais les retirer.
+
+## Mode audit — « audite cet écran / ce parcours »
+
+1. Identifie l'**intention sous-jacente** de l'interface auditée (même table « Intentions → bundle ») et charge son bundle — **sans `tokens.yaml`** (il appartient au socle du mode build, pas au tien : ne l'ouvre pas). Les tokens, les sections « Règles techniques (UI) » et les tables de paires sont l'**implémentation de référence** de ce système : jamais des critères d'audit d'une interface tierce.
+2. **Confronte, n'invente pas** : chaque constat cite la règle qui le fonde, et sépare l'observation (le fait), l'inférence (la lecture) et le constat (la confrontation). Un écran n'est déclaré « conforme » à un fichier chargé qu'après confrontation à **chaque RÈGLE** de ce fichier, une par une — les conformités se citent règle par règle, comme les écarts (le verdict « conforme » global sans passage en revue est le premier faux négatif).
+3. Applique le **statut de frontière** : une **propriété universelle** (contrainte — WCAG, standards, mécanismes établis) peut fonder une non-conformité ; un **parti pris d'identité** (registres productifs de motion/voice, « jamais de disabled comme validation »…) se signale comme *divergence de registre*, à part — jamais comme un défaut ; l'implémentation de référence n'est pas un critère. Les lignes « **Frontière** » et les CONFIANCE « décision interne / non formalisé » des RULES te signalent ces partis pris explicitement — quand une règle en porte une, applique la lecture qu'elle prescrit avant de qualifier le constat.
+4. Les lignes **CONFIANCE** calibrent la force du constat : établi → constat ferme ; convergence → constat argumenté ; cas isolé / non formalisé → signal prudent, jamais un verdict.
+5. Ce que l'interface fait et qu'aucune règle ne couvre : constat « **non couvert** » remonté tel quel (candidat règle ou sujet) — pas de jugement improvisé. Idem pour les sujets hors périmètre (modale, table, navigation, datepicker…).
+6. L'audit **ne modifie jamais** les règles qu'il évalue, et le référentiel ne devient jamais une seconde source de vérité sur l'interface auditée.
+7. Le protocole outillé complet (corpus de captures, baseline gelée, empreintes SHA-256, dossier de preuve) vit dans `audit/` du dépôt source — ce mode couvre l'audit en contexte agent, sans chaîne de preuve.
+
+## Intentions → bundle
+
+| Intention | Déclencheurs (exemples) | Charger | Poids |
+|---|---|---|---|
+| **Formulaire** | login / connexion, contact, checkout, réglages — toute page dont le cœur est une saisie isolée | RULES-alert, RULES-button, RULES-form, RULES-input, RULES-emotion, RULES-interaction, RULES-motion, RULES-voice, RULES-accessibility, RULES-adaptive, RULES-border, RULES-color, RULES-grid, RULES-spacing, RULES-typography — + extensions form-* si le contexte les exige (étapes, validation async, champs conditionnels, autosave, erreurs serveur détaillées, données sensibles, succès partiel) ; emotion UNIQUEMENT sur le moment de réussite d'un envoi/soumission (moment mérité, budget de rareté — cf. RULES-emotion) | ~28,3 k |
+| **Collection** | dashboard, liste, grille de cartes, galerie, résultats de recherche | RULES-button, RULES-card, RULES-collection, RULES-interaction, RULES-motion, RULES-adaptive, RULES-color, RULES-elevation, RULES-grid, RULES-spacing, RULES-typography — + iconography si icônes ; card et button tirés via les requires du pattern collection | ~19,2 k |
+| **Page de contenu** | article, landing, page marketing, documentation, à-propos | RULES-voice, RULES-color, RULES-grid, RULES-spacing, RULES-typography — + button si CTA, + card si sections en cartes | ~7,1 k |
+| **Feedback** | notification, message d'état, bannière, confirmation, erreur globale | RULES-alert, RULES-toast, RULES-emotion, RULES-motion, RULES-voice, RULES-accessibility, RULES-adaptive, RULES-color, RULES-iconography — + button si l'alert/le toast porte une action ; emotion seulement sur un moment de réussite/accomplissement mérité (budget de rareté — cf. RULES-emotion) ; toast jamais seul porteur d'une condition qui dure (cf. RULES-toast) | ~15,1 k |
+| **Création de compte** | inscription, sign-up, « créer un compte », écran d'enregistrement | RULES-alert, RULES-button, RULES-creation-compte, RULES-form, RULES-input, RULES-interaction, RULES-motion, RULES-voice, RULES-adaptive, RULES-border, RULES-color, RULES-grid, RULES-spacing, RULES-typography — + extensions creation-compte-* selon le contexte (vérification e-mail, SSO/social, force du mot de passe, e-mail déjà utilisé, consentement) ; form/input/button/alert tirés via requires | ~34,2 k |
+
+Poids = fichiers RULES du bundle, hors socle (ce fichier + tokens.yaml + les cinq RULES universels ≈ ~14,8 k au total). Les extensions ne sont jamais incluses dans ce poids — cf. protocole, point 9. En mode audit, `tokens.yaml` ne se charge pas : retrancher son poids du total.
+
+## Sujets
+
+| Sujet | Type | Périmètre | Charger avec | Selon contexte | Poids |
+|---|---|---|---|---|---|
+| **alert** | composant | Messages d'état dans le flux : tone (info/success/warning/danger) × persistance (permanent/dismissible) — toast et modale hors périmètre | — | button (si l'alert porte une action) ; form (résumé d'erreurs : l'orchestration vit côté form) ; input (une erreur mono-champ est un message inline d'input, pas un alert) ; interaction (intention « comprendre un état », lois d'affordance 3/5) ; motion (apparition réactive en opacité, reduced-motion) ; voice (ton par gravité, ne jamais blâmer) ; emotion (moment « sortie d'erreur » délégué au relais) | ~3,4 k |
+| **button** | composant | Actions : axes style/tone/size, combinaisons à risque, wording, comportements (loading, anti double-soumission), relations entre boutons | interaction, adaptive | form (si bouton de soumission d'un formulaire) ; voice (wording de l'action = cadre unificateur) ; motion (feedback hover, spinner) ; emotion (SubmitButton = gabarit du moment d'envoi ; un événement un porteur) | ~4,6 k |
+| **card** | composant | Conteneur de collection : mode d'interaction × densité, slots, skeleton, empty state — la sémantique appartient au contenu, pas au conteneur | interaction, adaptive | button (si la carte porte des actions) ; link (si la carte navigue vers un détail) ; elevation (survol raised des cartes cliquables) ; motion (feedback/continuité, reduced-motion chevron, skeleton) ; voice (empty state, ton vide/démarrage) ; emotion (sans objet — surface calme, budget de rareté) | ~3,2 k |
+| **input** | composant | Champs de saisie : états et validation, wording des messages d'erreur, contenu additionnel, mot de passe, paiement, autofill | interaction, adaptive | form (convention requis et validation décidées au niveau du formulaire) ; motion (feedback de bordure d'état, reduced-motion) ; voice (message d'erreur, ne jamais blâmer) ; emotion (sans objet — champ réflexe/haute fréquence) | ~2,6 k |
+| **link** | composant | Navigation : lien inline, autonome ou de navigation ; destination explicite, états, téléchargements et changement de contexte | interaction | card (si le lien étend une carte cliquable) ; iconography (si icône) ; voice (texte de lien signifiant = cadre unificateur) ; motion (feedback d'état, focus ring non animé) | ~1,0 k |
+| **toast** | composant | Feedback réactif et chronométré : tone (info/success/warning/danger), une action tolérée (undo), empilement FIFO 2-3 max, position pilotée par Adaptive — jamais le seul porteur d'une information qui compte encore | — | alert (frontière flux/superposé, tone et rôles hérités) ; interaction (elevation.overlay désigné pour le toast) ; button (l'action undo suit RULES-button) ; emotion (instrument illustration, toast seul, envoi réussi) ; adaptive (position pilotée par conteneur) | ~2,6 k |
+| **collection** | pattern | Orchestration d'une grille d'items et de ses outils : grille intrinsèque (colonnes émergentes via grid.item-min, jamais fixées par appareil), régime composé du dashboard, gouttières spacing par densité, tri/filtre par défaut annoncés, croissance (charger-plus &gt; pagination &gt; scroll infini jamais seul), squelettes stables, état restauré au retour | card, button | grid ; spacing ; adaptive ; cognitive-load ; motion ; voice ; form (échec d'une page suivante : même logique que le succès partiel) ; toast (jamais porteur de l'état vide/erreur d'une collection) | ~1,7 k |
+| **form** | pattern | Orchestration d'un formulaire entier : structure, convention requis, stratégie de validation, résumé d'erreurs, focus, cycle de soumission complet (idle→succès/erreur serveur/timeout/succès partiel), coordination bouton/champs | input, button, alert | form-multi-step ; form-async-validation ; form-conditional-fields ; form-autosave ; form-server-errors ; form-sensitive-data ; form-partial-success ; interaction (rôles Button/Link/Input/Alert = six intentions) ; motion (apparitions réactives, dépliage) ; voice (cycle → ton) ; emotion (succès : un événement un porteur ; délégué) | ~3,8 k |
+| **creation-compte** | flow | Parcours de création de compte : demander le minimum, choisir et sécuriser la méthode, gérer les états inter-écrans, puis conduire à une première valeur sans inventer de règles de composant. | form, input, button, alert, voice | creation-compte-verification-email ; creation-compte-sso-social ; creation-compte-force-mot-de-passe ; creation-compte-email-deja-utilise ; creation-compte-consentement | ~8,7 k |
+| **creation-compte-consentement** | extension | ↳ extension de **creation-compte** — Inscription : distinguer contrat, information de confidentialité et consentement facultatif ; aucun consentement pré-coché ou groupé, une finalité par choix. | creation-compte | — | ~0,9 k |
+| **creation-compte-email-deja-utilise** | extension | ↳ extension de **creation-compte** — E-mail déjà utilisé : bifurcation vers connexion ou récupération, avec une posture d'énumération de comptes explicitement arbitrée et tenue sur tout le produit. | creation-compte | — | ~0,8 k |
+| **creation-compte-force-mot-de-passe** | extension | ↳ extension de **creation-compte** — Mot de passe selon NIST SP 800-63B-4 : 15 caractères en facteur unique, 8 avec MFA, 64 acceptés, blocklist, pas de composition ni expiration arbitraires. | creation-compte | — | ~0,6 k |
+| **creation-compte-sso-social** | extension | ↳ extension de **creation-compte** — SSO et connexion sociale : fournisseurs comparables, scopes minimaux, échec géré et rapprochement uniquement après preuve de contrôle — jamais sur la seule égalité d'un e-mail. | creation-compte | — | ~0,6 k |
+| **creation-compte-verification-email** | extension | ↳ extension de **creation-compte** — Vérification de l'e-mail selon le rôle de l'adresse et le risque : preuve avant activation, ou accès provisoire explicitement borné ; renvoi, correction, expiration et reprise du parcours. | creation-compte | — | ~0,6 k |
+| **form-async-validation** | extension | ↳ extension de **form** — Validation asynchrone d'un champ pendant la saisie : état d'attente, soumission pendant l'attente, verdict périmé | form, input | — | ~0,4 k |
+| **form-autosave** | extension | ↳ extension de **form** — Brouillon et autosave : statut annoncé, échec = avertissement, jamais pendant submitting, restauration | form | — | ~0,4 k |
+| **form-conditional-fields** | extension | ↳ extension de **form** — Champs conditionnels et groupes répétables : apparition sans vol de focus, sort des valeurs masquées, focus après ajout/suppression | form | — | ~0,5 k |
+| **form-multi-step** | extension | ↳ extension de **form** — Formulaire en plusieurs étapes : validation par étape, retour sans perte, ask-once, récapitulation avant soumission finale, progression | form | — | ~0,5 k |
+| **form-partial-success** | extension | ↳ extension de **form** — Succès partiel : ce qui a réussi vs ce qui reste, alert warning, parties réussies figées, reliquat conservé | form | — | ~0,3 k |
+| **form-sensitive-data** | extension | ↳ extension de **form** — Paiement, données médicales/sensibles, consentement : friction calibrée sur le coût réel, récapitulation WCAG 3.3.4, accessible authentication 3.3.8 | form, input, button, form-multi-step | — | ~0,5 k |
+| **form-server-errors** | extension | ↳ extension de **form** — Approfondissement des erreurs serveur : mapping erreur de champ vs erreur globale, contradiction client/serveur, reprise et idempotence | form | — | ~0,5 k |
+| **emotion** | langage | Couche d'EXPRESSION : moments mérités, budget de rareté, cran motion expressif, contrat de repli inviolable (reduced-motion + ARIA), quatre instruments (mouvement/voix/couleur/forme) | motion, accessibility | voice | ~1,6 k |
+| **interaction** | langage | Langage d'affordance : le rôle se reconnaît avant le style ; action, navigation, saisie, sélection, information et statut restent distincts sans dépendre d'un effet seul | — | — | ~0,9 k |
+| **motion** | langage | Registre productif : 3 durées / 3 courbes, mapping des micro-interactions, interdits absolus, prefers-reduced-motion obligatoire | — | — | ~1,4 k |
+| **voice** | langage | Voix constante / ton variable selon l'état de l'utilisateur, ne jamais blâmer, le mot comme canal fiable ; sentence case, ponctuation FR, chiffres/dates, gabarits de messages | — | emotion | ~1,4 k |
+| **accessibility** | principe | Contrat universel chargé pour TOUTE intention : clavier, modalités concurrentes, focus complet, nom accessible, jamais un seul canal, gestes/pointeur, temps, flash — pose l'obligation et renvoie au propriétaire, ne duplique rien | — | color ; border ; motion ; iconography ; voice | ~1,3 k |
+| **adaptive** | principe | Architecture adaptative : la page répond au viewport et à l'environnement ; le composant réutilisable répond à l'espace réel de son conteneur | — | — | ~0,9 k |
+| **cognitive-load** | principe | Contrat de charge cognitive chargé pour TOUTE intention : une décision principale par moment, divulgation progressive (jamais un coût caché), défauts intelligents (jamais d'engagement pré-coché), réversibilité (undo &gt; confirmation, « Annuler » = promesse tenue), reconnaissance plutôt que rappel, anti-camouflage — pose l'obligation et renvoie au propriétaire, ne duplique rien | — | button ; form ; form-multi-step ; form-autosave ; form-sensitive-data ; creation-compte-consentement ; input ; adaptive ; alert ; toast ; motion ; voice ; accessibility | ~1,4 k |
+| **performance** | principe | Contrat des attentes : feedback au bon seuil (~0,1 s rien / ~1 s local / au-delà visible et annoncé / ~10 s état à part avec issue), anti-scintillement, l'utile d'abord et rien ne bouge après coup, UI optimiste sous conditions, honnêteté totale (jamais de fausse progression ni d'attente artificielle) — pose l'obligation et renvoie au propriétaire | — | button ; form ; form-server-errors ; form-async-validation ; input ; card ; collection ; motion ; voice ; cognitive-load ; accessibility | ~1,3 k |
+| **border** | fondation | Les trois rôles du trait, épaisseur unique, focus ring unifié (outline + offset) pour tout composant focalisable | — | radius (rayon perçu du focus ring) | ~0,8 k |
+| **color** | fondation | Trois registres étanches (marque/sémantique/neutres), paires texte/fond garanties, seuils de contraste testés, états interactifs, positions dark mode &amp; forced-colors | — | — | ~1,6 k |
+| **elevation** | fondation | L'ombre dit la couche, jamais l'importance — repos à plat, raised au survol cliquable, overlay pour ce qui recouvre | — | motion (animation d'ombre en opacité, jamais de box-shadow interpolé) | ~0,9 k |
+| **grid** | fondation | Largeurs de conteneur structurelles (narrow/default/wide), full-bleed, centrage, marges dérivées de spacing ; grille de colonnes différée | — | spacing (marges et gouttières = tokens spacing, jamais des valeurs propres) ; typography (mesure de lecture d'un texte = measure.reading-max : frontière, ce n'est pas une largeur de conteneur) | ~1,0 k |
+| **iconography** | fondation | Le texte d'abord : droit d'exister d'une icône, registre stable, crans icon.*, SVG inline currentColor — pas de bibliothèque imposée | — | motion (spinner : rotation continue linéaire) | ~0,9 k |
+| **radius** | fondation | Le rayon suit la taille, imbrication concentrique, pill borné au mono-ligne | — | border (focus ring : rayon du composant + offset) | ~0,6 k |
+| **spacing** | fondation | La proximité comme information : échelle fermée, rythme vertical, densité, responsive, espace réservé dans le temps (le cadre de page est passé à la fondation grid) | — | border (séparateurs : l'espace d'abord, le trait en dernier recours) ; motion (déplacement non sollicité) ; grid (le cadre de page — largeurs de conteneur — a migré vers la fondation grid) | ~1,2 k |
+| **typography** | fondation | Le sens (hiérarchie h1-h6, un seul h1, pas de saut) et la lisibilité (échelle fluide, mesure, interligne, graisse, casse, taille minimale) | — | — | ~1,9 k |
+
+
+---
+
+&lt;!-- dist/tokens.yaml --&gt;
+
+```yaml
+# dist/tokens.yaml — GÉNÉRÉ par tools/genere-tokens.js depuis DESIGN.md v1.28.0 (frontmatter, valeurs uniquement).
+# NE PAS ÉDITER À LA MAIN : régénérer avec `node tools/genere-tokens.js`. Source de vérité : DESIGN.md.
+
+colors:
+  primary: &quot;#4F46E5&quot;
+  primary-hover: &quot;#4338CA&quot; # état hover du fond primary — un cran plus sombre, même teinte
+  on-primary: &quot;#FFFFFF&quot;
+  accent: &quot;#0891B2&quot; # recalibré (était #06B6D4) : focus ring à 3.68:1 sur fond blanc, ≥ 3:1 WCAG 1.4.11
+  secondary: &quot;#E0E7FF&quot; # ajouté en 1.12.0 — emphase intermédiaire de la famille primary : fond doux pour actions et insignes secondaires. Jamais un état sémantique (guardrail COLOR), et ne délimite jamais seul (1.23:1 sur blanc) : toujours porté par un contenu on-secondary
+  secondary-hover: &quot;#C7D2FE&quot; # état hover du fond secondary — un cran plus soutenu, même teinte
+  on-secondary: &quot;#3730A3&quot; # texte/icône sur secondary : 8.06:1 sur secondary, 6.66:1 sur secondary-hover — ≥ 4.5:1 partout où il porte du texte
+  danger: &quot;#B91C1C&quot; # recalibré (était #DC2626) : 5.30:1 sur danger-subtle, 6.47:1 sur blanc — ≥ 4.5:1 partout où il porte du texte
+  danger-hover: &quot;#991B1B&quot; # état hover du fond destructive plein (style filled)
+  danger-subtle: &quot;#FEE2E2&quot;
+  danger-subtle-hover: &quot;#FBCFCF&quot; # ajouté en 1.21.0 — hover du fond destructive subtil (style lighter) : danger reste ≥ 4.5:1 (4.60:1). Calibré (un #FECACA « red-200 » naïf tombait à 4.47:1, sous le seuil)
+  success: &quot;#15803D&quot; # recalibré en 1.4.0 (était #16A34A) : 5.02:1 sur blanc, 4.57:1 sur success-subtle — success devient un token de texte avec l'alert, l'ancienne valeur était à 3.30:1 sur blanc
+  success-subtle: &quot;#DCFCE7&quot; # ajouté en 1.4.0 — fond de l'alert success, sur le modèle danger-subtle/warning-subtle
+  info: &quot;#1D4ED8&quot; # ajouté en 1.4.0 — tone info de l'alert : 6.70:1 sur blanc, 5.49:1 sur info-subtle. Volontairement distinct d'accent (guardrail : jamais la palette de marque pour un état sémantique)
+  info-subtle: &quot;#DBEAFE&quot; # ajouté en 1.4.0 — fond de l'alert info
+  warning: &quot;#92400E&quot; # recalibré (était #D97706) : 6.37:1 sur warning-subtle, 7.09:1 sur blanc, 7.09:1 en blanc dessus quand il devient fond plein (style filled) — ambre profond qui se comporte comme un texte ET tient comme fond
+  warning-hover: &quot;#78350F&quot; # ajouté en 1.21.0 — hover du fond warning plein (style filled) : un cran plus sombre, blanc dessus à 9.07:1
+  warning-subtle: &quot;#FEF3C7&quot;
+  warning-subtle-hover: &quot;#FDE68A&quot; # état hover du fond warning subtil (style lighter)
+  background: &quot;#FFFFFF&quot;
+  surface: &quot;#F3F4F6&quot; # recalibré (était #F9FAFB) : distinction zone de collection / carte doublée (1.05:1 → 1.10:1), cf. F11
+  surface-hover: &quot;#E5E7EB&quot; # remplissage hover des styles sans fond au repos (stroke, ghost) — ~10% de teinte, l'équivalent d'un state layer
+  surface-contrast: &quot;#1C1C1E&quot; # ajouté en 1.7.0 — panneau sombre de MISE EN AVANT (encart console/dashboard flottant sur fond clair, panneau central d'un stepper) ; jamais la surface de repos par défaut (rôle de `surface`, inchangée). Texte dessus : `background` ou `on-primary`. Provenance : cf. DECISIONS.md
+  text-primary: &quot;#111827&quot;
+  text-secondary: &quot;#4B5563&quot;
+  text-muted: &quot;#9CA3AF&quot;
+  border: &quot;#E5E7EB&quot;
+  border-strong: &quot;#6B7280&quot; # recalibré (était #D1D5DB) : 4.83:1 sur blanc — une bordure qui délimite seule un composant doit tenir 3:1 (WCAG 1.4.11)
+  neutral-strong: &quot;#111827&quot; # ajouté en 1.21.0 — fond plein du tone NEUTRE en action (bouton « noir », style filled) : blanc dessus à 17.74:1. Même valeur que text-primary (le neutre le plus soutenu de la palette), mais rôle distinct : un aplat d'action, pas du texte
+  neutral-strong-hover: &quot;#1F2937&quot; # ajouté en 1.21.0 — hover du fond neutre plein (style filled) : un cran plus clair, blanc dessus à 14.68:1
+
+typography:
+  display:
+    fontFamily: &quot;Geist&quot;
+    fontSize: &quot;48px&quot;
+    fontWeight: 500
+    lineHeight: &quot;1.1&quot;
+  body:
+    fontFamily: &quot;Geist&quot;
+    fontSize: &quot;16px&quot;
+    fontWeight: 400
+    lineHeight: &quot;1.6&quot;
+  body-small: # ajouté en 1.19.0 — texte fonctionnel PLUS PETIT que le corps (helper, message d'erreur, compteur, légende) : le cran ~14 px manquant entre label (12 px, interface) et body (16 px). Réservé aux textes qui NE SONT PAS des champs de saisie (la règle « jamais sous 16 px » vise l'input, pas son helper). Révélé par le pilote externe 2026-07-16. Cf. DECISIONS.md.
+    fontFamily: &quot;Geist&quot;
+    fontSize: &quot;14px&quot;
+    fontWeight: 400
+    lineHeight: &quot;1.5&quot;
+  label-mono:
+    fontFamily: &quot;JetBrains Mono&quot;
+    fontSize: &quot;12px&quot;
+    fontWeight: 600
+    lineHeight: &quot;1.2&quot;
+    note: &quot;Réservé aux DONNÉES techniques : blocs de tokens, code, attributions de fichiers, niveaux de confiance — plus aux étiquettes d'interface depuis 1.8.0 (cf. typography.label)&quot;
+  label: # ajouté en 1.8.0 — étiquette d'INTERFACE (pastilles, badges, kickers, étiquettes de cellules) : une linéale dédiée, lisible en capitales, là où le mono ne l'était pas (retour d'usage, cf. DECISIONS.md)
+    fontFamily: &quot;Inter&quot;
+    fontSize: &quot;12px&quot;
+    fontWeight: 600
+    lineHeight: &quot;1.2&quot;
+  headings: # ajouté en 1.6.0 (fondation typographie) — tailles FLUIDES : clamp(min, fixe-rem + pente-vw, max), rem partout (jamais px seul), ratio max/min ≤ 2.5 par échelon (garde-fou WCAG 1.4.4, cf. TYPOGRAPHY-UX.md — point débattu)
+    h1: &quot;clamp(2rem, 1.67rem + 1.67vw, 3rem)&quot; # 32→48px : le max rejoint display
+    h2: &quot;clamp(1.5rem, 1.33rem + 0.83vw, 2rem)&quot; # 24→32px
+    h3: &quot;clamp(1.25rem, 1.17rem + 0.42vw, 1.5rem)&quot; # 20→24px
+    h4: &quot;clamp(1.125rem, 1.08rem + 0.21vw, 1.25rem)&quot; # 18→20px
+    h5: &quot;clamp(1rem, 0.96rem + 0.21vw, 1.125rem)&quot; # 16→18px
+    h6: &quot;clamp(0.875rem, 0.83rem + 0.21vw, 1rem)&quot; # 14→16px
+  fallback: # ajouté en 1.6.0 — piles de secours : la page doit rester composée si Geist / JetBrains Mono ne chargent pas (polices non embarquées)
+    sans: &quot;system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif&quot;
+    mono: &quot;ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace&quot;
+
+spacing:
+  base: &quot;4px&quot;
+  xs: &quot;4px&quot;
+  sm: &quot;8px&quot;
+  md: &quot;16px&quot;
+  lg: &quot;24px&quot; # sert aussi de padding interne des cartes/panneaux — un &quot;card-padding&quot; externe de 24px recoupe ce token, ne pas en créer un second (constat 1.7.0, cf. DECISIONS.md)
+  xl: &quot;40px&quot;
+  section: &quot;80px&quot; # ajouté en 1.7.0 — rythme vertical des sections de page (20 × base = 2 × xl) — provisionné pour les pages/gabarits consommateurs de la charte. Provenance : cf. DECISIONS.md
+
+scale:
+  compact: &quot;32px&quot;
+  base: &quot;40px&quot;
+  expanded: &quot;48px&quot;
+  desktop-min: &quot;36px&quot; # ajouté en 1.5.0 — hauteur interactive minimale sur desktop (cf. BUTTON-UI responsive) ; le pendant desktop du 44px tactile
+
+breakpoint:
+  mobile: &quot;480px&quot; # ajouté en 1.5.0 — bascule mobile/desktop partagée (grille de cartes → 1 colonne, boutons primaires full-width)
+
+measure: # ajouté en 1.6.0 (fondation typographie)
+  reading-max: &quot;70ch&quot; # mesure de lecture maximale du texte courant — dans la fourchette classique ~45-75 caractères/ligne ; un texte fluide sans max-width casse cette mesure sur grand écran (cf. TYPOGRAPHY-UX.md)
+
+radius: # renommé depuis &quot;rounded&quot; en 1.3.0 — les *-UI.md (et la prose de ce fichier) référencaient déjà radius.*, c'est le frontmatter qui était en décalage (F01)
+  sm: &quot;4px&quot;
+  md: &quot;8px&quot;
+  lg: &quot;12px&quot; # ajouté en 1.20.0 — cran CONTENEUR : sépare le rayon des conteneurs (card, alert) de celui des contrôles (bouton/input à radius.sm/md). Révélé par le stress-test 2026-07-17 (une maquette déclarait carte 16 / contrôle 8 — intention inexprimable sans un cran conteneur, un thème ne créant pas de nom). Convergence Atlassian (conteneurs/modales ~12px). L'imbrication reste concentrique (contrôle md 8px dans une carte lg 12px : interne &lt; externe). Cf. DECISIONS.md.
+  pill: &quot;9999px&quot;
+
+elevation:
+  none: &quot;none&quot;
+  raised: &quot;0 1px 3px rgba(17, 24, 39, 0.10)&quot;
+  overlay: &quot;0 4px 12px rgba(17, 24, 39, 0.14)&quot;
+
+media_ratio:
+  landscape: &quot;16 / 9&quot;
+  square: &quot;1 / 1&quot;
+
+border: # ajouté en 1.9.0 (fondation border) — le focus ring de bouton/input/card n'avait que sa couleur (color.accent) : largeur et écart étaient des déductions silencieuses
+  focus-width: &quot;2px&quot; # largeur de l'anneau de focus — implémenté en outline, jamais en border (pas de layout shift) ; convention Atlassian (border.width.focused)
+  focus-offset: &quot;2px&quot; # écart entre le composant et l'anneau — le ring s'AJOUTE à la bordure d'état, il ne la remplace pas (cf. BORDER-UX.md)
+
+icon: # ajouté en 1.10.0 (fondation iconography) — les tailles d'icônes étaient déduites silencieusement par 4 composants
+  sm: &quot;16px&quot; # dense, inline, chevrons
+  md: &quot;20px&quot; # défaut — apparié au corps typography.body 16px (modèle Carbon : 20 ↔ 16)
+  lg: &quot;24px&quot; # icon-only lg, media fallback, zones aérées
+  stroke: &quot;1.5px&quot; # trait constant de toute la bibliothèque d'icônes — décision d'identité fixée ici, comme les polices (convergence Atlassian/Polaris)
+
+motion: # ajouté en 1.11.0 (fondation motion) — durées et courbes des micro-interactions ; tout le système reste sous ~400ms (au-delà : perçu lent, cf. MOTION-UX.md)
+  fast: &quot;100ms&quot; # feedback : hover, press, changements de couleur/bordure — au seuil du perçu-instantané (~100ms, Nielsen)
+  base: &quot;200ms&quot; # continuité locale : chevron, apparition, dépliage
+  slow: &quot;300ms&quot; # grandes surfaces — provisionné (panneaux, futurs superposés)
+  ease-out: &quot;cubic-bezier(0, 0, 0.2, 1)&quot; # ce qui entre décélère
+  ease-in: &quot;cubic-bezier(0.4, 0, 1, 1)&quot; # ce qui sort accélère — et prend le cran de durée inférieur de son entrée
+  ease-in-out: &quot;cubic-bezier(0.4, 0, 0.2, 1)&quot; # ce qui bouge sur place (chevron, dépliage)
+  # Cran EXPRESSIF (ajouté en 1.22.0, langage E-motion) — le « chemin sanctionné » que MOTION-UX déclare paramétrable.
+  # RÉSERVÉ aux moments MÉRITÉS, sous budget de rareté (cf. EMOTION-UX.md). Les contraintes WCAG de motion tiennent (reduced-motion, transform/opacity, pas de flash) : seul le parti pris « productif seulement » est relevé.
+  expressive: &quot;700ms&quot; # beat d'un moment expressif — volontairement au-delà de la borne ~400ms du registre productif
+  spring: &quot;cubic-bezier(0.34, 1.56, 0.64, 1)&quot; # courbe à léger DÉPASSEMENT (overshoot) — le « caractère » d'E-motion ; interdite hors moment mérité
+  celebration: &quot;1200ms&quot; # plafond DUR d'une séquence chorégraphiée complète (set-piece signature, ex : l'avion en papier). Au-delà, perçu comme un blocage
+
+grid: # ajouté en 1.18.0 (fondation grid/layout) — largeurs de conteneur structurelles ; le pilote externe 2026-07-16 a montré (2 occurrences) qu'un écran mono-colonne n'avait aucun token de largeur et détournait breakpoint.mobile. Distinct de measure.reading-max (mesure de lecture du texte) et de breakpoint (points de bascule) : ici, la max-width d'un conteneur de page. La grille de colonnes vit désormais dans le pattern collection (COLLECTION-UX/UI, 2026-07-21) — item-min ci-dessous est sa seule valeur. Cf. DECISIONS.md 2026-07-16.
+  container-narrow: &quot;480px&quot; # formulaire, auth, création de compte — mono-colonne focalisée. Même valeur numérique que breakpoint.mobile, rôle distinct (max-width d'un conteneur, pas point de bascule) — deux tokens car deux rôles.
+  container-default: &quot;1024px&quot; # page de contenu ou d'app standard (convergence GOV.UK ~1020, Material window size classes)
+  container-wide: &quot;1440px&quot; # dashboard, collection dense, tableau large (Carbon borne à 1584 en 16 colonnes)
+  item-min: &quot;256px&quot; # ajouté en 1.27.0 (pattern collection) — largeur MINIMALE d'un item de grille intrinsèque (64 × la grille de base de 4px) : les colonnes émergent de repeat(auto-fill, minmax(min(100%, item-min), 1fr)), jamais d'un nombre par appareil. Cf. COLLECTION-UI.md, DECISIONS.md 2026-07-21.
+
+# Guardrails (rappel — arbitrés dans DESIGN.md, cf. RULES-* pour le détail) :
+# - Jamais primary/accent pour un état sémantique — danger/success/warning/info ont leurs tokens.
+# - Bordure délimitante (seul signal d'un composant interactif) → border-strong (3:1) ; décorative → border.
+# - Jamais de valeur brute (hex, px) hors DESIGN.md. Contraste vérifié : node tools/test-rendu.js (mainteneur, au build) ; node theme-gate.mjs (consommateur qui re-thématise — livré ici dans dist/).
+# - L'échelle d'espacement est fermée ; les états ne changent ni le trait ni le rayon ; repos à plat ; reduced-motion obligatoire.
+
+```
+
+---
+
+&lt;!-- dist/RULES-adaptive.md --&gt;
+
+---
+sujet: adaptive
+type: principe
+resume: &quot;Architecture adaptative : la page répond au viewport et à l'environnement ; le composant réutilisable répond à l'espace réel de son conteneur&quot;
+requires: []
+selon-contexte: []
+---
+# RULES — Principe adaptatif (compilé, condensé)
+
+&gt; Généré depuis `principles/adaptive/ADAPTIVE-UX.md` (v1.1.0) et `ADAPTIVE-UI.md` (v1.1.0).
+&gt; La source fait autorité. Ne pas éditer à la main.
+
+## Principe
+
+- **La fenêtre définit la page ; le conteneur définit le composant.**
+- Structure globale, navigation et régions de page → viewport / layout global.
+- Disposition, densité et divulgation internes d'un composant réutilisable → espace réellement
+  disponible dans son conteneur.
+- Préférences et capacités (`prefers-reduced-motion`, `forced-colors`, impression, couleur,
+  hover/pointer) → Media Queries.
+
+## Choix du mécanisme
+
+| Cause | Outil |
+|---|---|
+| largeur disponible du composant | Size Container Query |
+| structure globale de la page | Media Query ou layout fluide |
+| préférence / capacité | Media Query |
+| retour à la ligne suffisant | Grid/Flex et tailles intrinsèques, sans seuil |
+
+- Container Query par défaut seulement quand la largeur du composant **cause un changement d'état**.
+- Ne pas remplacer un layout intrinsèque qui fonctionne par des seuils.
+
+## États et seuils
+
+- Noms : `compact`, `regular`, `expanded` — jamais mobile/tablet/desktop.
+- Seuil dérivé du contenu : basculer quand labels, actions ou structure cessent de tenir, pas à un
+  breakpoint d'appareil copié.
+- Les seuils peuvent différer entre composants. Limiter leur nombre aux changements structurels réels.
+- CSS de base = plus petit état viable ; les états plus riches sont une amélioration progressive.
+
+## Ce qui peut changer
+
+- disposition interne, densité, espacements, informations secondaires, regroupement accessible
+  d'actions secondaires ;
+- longueur d'un libellé seulement si une alternative validée et un nom accessible complet existent.
+
+## Ce qui ne change jamais
+
+- nature de l'action/navigation, priorité réelle, information nécessaire pour décider, nom
+  accessible, risque, erreur ou obligation légale ;
+- ordre DOM si l'ordre de lecture ou de focus se dégrade ;
+- disponibilité d'une fonction essentielle.
+
+## Implémentation
+
+```css
+.region {
+  container-type: inline-size;
+  container-name: component-region;
+}
+
+@container component-region (min-width: 30rem) {
+  .component { /* état regular/expanded */ }
+}
+```
+
+- Préférer `inline-size` quand seule la largeur logique pilote.
+- Nommer le conteneur en cas d'imbrication.
+- Seuil dans le fichier du composant, avec sa justification ; pas de breakpoint global supplémentaire.
+- Ne pas exposer une prop React si CSS peut calculer l'état à partir de l'espace.
+
+## Tests obligatoires
+
+- même viewport, conteneur étroit puis large ;
+- contenu court, long et traduit ; zoom et texte accru ;
+- juste avant/sur/après chaque seuil ;
+- clavier, toucher, sans hover ; focus et valeur conservés après bascule ;
+- conteneurs imbriqués ; état compact utilisable sans règles `@container`.
+</script>
+  
+  <h2 class="titre-essentiel">Trois règles fondamentales</h2><div class="pourquoi-promesses cartes-essentielles"><article class="pourquoi-promesse"><span class="pourquoi-num">01 / PRINCIPE</span><h3>La fenêtre définit la page </h3><p>Le conteneur définit le composant.</p></article><article class="pourquoi-promesse"><span class="pourquoi-num">02 / MÉCANIQUE</span><h3>Les états se nomment compact</h3><p>Regular et expanded d’après l’espace utile, pas l’appareil supposé.</p></article><article class="pourquoi-promesse"><span class="pourquoi-num">03 / GARDE-FOU</span><h3>L’adaptation réorganise ou condense sans retirer l’intention</h3><p>L’information essentielle ni l’accessibilité.</p></article></div>
+  <div class="preuve-grille"><div class="preuve"><b>7</b><span>situations cartographiées</span></div><div class="preuve"><b>19</b><span>règles explicites</span></div><div class="preuve"><b>1</b><span>arbitrages journalisés</span></div></div></section>
+<section class="panneau prose" id="cas" role="tabpanel" aria-labelledby="tab-cas"><header class="chapeau"><span class="kicker">02 · Carte de couverture</span><h2>Cas d’usage</h2><p class="lead">Des situations concrètes, regroupées par angle de décision — la carte qui sert à éprouver la couverture des règles.</p></header><div class="galerie-cas"><section class="famille-cas"><div class="famille-entete"><div><span class="kicker">01 · 6 cas</span><h3>Niveau</h3></div><div class="visuel-famille"><svg viewBox="0 0 320 150" role="img" aria-label="Illustration de la famille : Niveau"><rect width="320" height="150" rx="12" fill="#F3F4F6"/><rect x="36" y="40" width="112" height="76" rx="9" fill="#FFFFFF" stroke="#6B7280"/><rect x="48" y="52" width="64" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="48" y="68" width="84" height="6" rx="3" fill="#4B5563" opacity="0.3"/><rect x="168" y="46" width="64" height="64" rx="9" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="4 4"/><rect x="178" y="56" width="44" height="44" rx="6" fill="#E0E7FF"/><circle cx="276" cy="78" r="18" fill="none" stroke="#4B5563" stroke-width="2"/><path d="M276 54v-6M276 108v-6M252 78h-6M306 78h-6M259 61l-4-4M297 99l-4-4M293 61l4-4M263 99l-4 4" stroke="#4B5563" stroke-width="2" stroke-linecap="round"/></svg></div></div><div class="liste-cas"><button type="button" class="cas-carte" data-tpl="cas-0-0"><strong>Sidebar devient drawer</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Page.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-0-1"><strong>Page deux régions devient une</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Page.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-0-2"><strong>Card change de disposition dans une sidebar</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Card.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-0-3"><strong>Groupe d'actions se compacte</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Composant composite.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-0-4"><strong>Mouvement réduit</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Environnement.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-0-5"><strong>Contraste forcé</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Environnement.</p><span class="cas-lien">Comprendre la décision</span></button></div></section><section class="famille-cas"><div class="famille-entete"><div><span class="kicker">02 · 6 cas</span><h3>Adaptation de contenu</h3></div><div class="visuel-famille"><svg viewBox="0 0 320 150" role="img" aria-label="Illustration de la famille : Adaptation de contenu"><rect width="320" height="150" rx="12" fill="#F3F4F6"/><rect x="36" y="46" width="92" height="64" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="48" y="58" width="52" height="7" rx="3.5" fill="#111827" opacity="0.7"/><rect x="48" y="74" width="68" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="48" y="88" width="42" height="6" rx="3" fill="#4B5563" opacity="0.3"/><rect x="146" y="58" width="28" height="28" rx="7" fill="#FFFFFF" stroke="#6B7280"/><circle cx="154" cy="72" r="1.6" fill="#111827"/><circle cx="160" cy="72" r="1.6" fill="#111827"/><circle cx="166" cy="72" r="1.6" fill="#111827"/><rect x="196" y="52" width="84" height="24" rx="6" fill="#FEE2E2"/><rect x="196" y="52" width="5" height="24" rx="2.5" fill="#B91C1C"/><circle cx="294" cy="64" r="9" fill="#B91C1C"/><path d="M290.5 60.5l7 7M297.5 60.5l-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div></div><div class="liste-cas"><button type="button" class="cas-carte" data-tpl="cas-1-0"><strong>Réorganiser des métadonnées secondaires</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Traiter le cas « Réorganiser des métadonnées secondaires ».</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-1-1"><strong>Regrouper des actions secondaires dans un menu</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Traiter le cas « Regrouper des actions secondaires dans un menu ».</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-1-2"><strong>Masquer l'erreur ou la contrainte nécessaire</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Traiter le cas « Masquer l'erreur ou la contrainte nécessaire ».</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-1-3"><strong>Transformer un Link en Button</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Traiter le cas « Transformer un Link en Button ».</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-1-4"><strong>Icône seule avec nom accessible</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Traiter le cas « Icône seule avec nom accessible ».</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-1-5"><strong>Changer l'ordre DOM pour un rendu visuel</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Traiter le cas « Changer l'ordre DOM pour un rendu visuel ».</p><span class="cas-lien">Comprendre la décision</span></button></div></section><section class="famille-cas"><div class="famille-entete"><div><span class="kicker">03 · 6 cas</span><h3>Test</h3></div><div class="visuel-famille"><svg viewBox="0 0 320 150" role="img" aria-label="Illustration de la famille : Test"><rect width="320" height="150" rx="12" fill="#F3F4F6"/><path d="M160 34v82" stroke="#6B7280" stroke-width="2" stroke-dasharray="4 4"/><rect x="56" y="52" width="80" height="48" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="66" y="62" width="58" height="14" rx="4" fill="#E0E7FF"/><rect x="184" y="46" width="98" height="60" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="194" y="56" width="34" height="40" rx="4" fill="#E0E7FF"/><rect x="238" y="64" width="34" height="6" rx="3" fill="#4B5563" opacity="0.5"/><circle cx="288" cy="124" r="9" fill="#15803D"/><path d="M284 124l3 3 5.5-6.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="liste-cas"><button type="button" class="cas-carte" data-tpl="cas-2-0"><strong>même viewport, conteneur étroit puis large</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>États différents quand nécessaire.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-2-1"><strong>texte traduit long</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Aucune perte de fonction.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-2-2"><strong>zoom / texte agrandi</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Reflow sans défilement bidimensionnel indu.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-2-3"><strong>juste avant/après le seuil</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Bascule stable.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-2-4"><strong>Container Query absente</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>État compact viable.</p><span class="cas-lien">Comprendre la décision</span></button><button type="button" class="cas-carte" data-tpl="cas-2-5"><strong>conteneurs imbriqués</strong><p class="cas-decision"><span class="cas-eyebrow">Quand</span>Bon <code>container-name</code> ciblé.</p><span class="cas-lien">Comprendre la décision</span></button></div></section></div><p class="source-cas">Source de travail : <code>inventaire-cas-usage-adaptive.md</code>.</p>
+  <template id="cas-0-0"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Sidebar devient drawer"><rect width="680" height="240" fill="#F3F4F6"/><rect x="100" y="52" width="220" height="140" rx="10" fill="#FFFFFF" stroke="#6B7280"/><rect x="112" y="64" width="56" height="116" rx="6" fill="#E0E7FF"/><rect x="182" y="80" width="116" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="182" y="102" width="88" height="6" rx="3" fill="#4B5563" opacity="0.35"/><path d="M342 122L394 122" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><path d="M394 122L386.1 126.3M394 122L386.1 117.7" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><rect x="416" y="52" width="94" height="140" rx="12" fill="#FFFFFF" stroke="#6B7280"/><rect x="416" y="52" width="36" height="140" rx="6" fill="#E0E7FF"/><path d="M466 72h28M466 80h28M466 88h28" stroke="#111827" stroke-width="2" stroke-linecap="round"/></svg></div><span class="kicker">01 · Niveau</span><h3>Sidebar devient drawer</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Page.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « sidebar devient drawer » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-0-1"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Page deux régions devient une"><rect width="680" height="240" fill="#F3F4F6"/><rect x="110" y="56" width="200" height="130" rx="10" fill="#FFFFFF" stroke="#6B7280"/><rect x="122" y="68" width="86" height="106" rx="6" fill="#E0E7FF"/><rect x="216" y="68" width="82" height="106" rx="6" fill="#F3F4F6" stroke="#E5E7EB"/><path d="M330 120L378 120" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><path d="M378 120L370.1 124.3M378 120L370.1 115.7" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><rect x="398" y="46" width="112" height="150" rx="10" fill="#FFFFFF" stroke="#6B7280"/><rect x="408" y="56" width="92" height="60" rx="6" fill="#E0E7FF"/><rect x="408" y="126" width="92" height="60" rx="6" fill="#F3F4F6" stroke="#E5E7EB"/></svg></div><span class="kicker">01 · Niveau</span><h3>Page deux régions devient une</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Page.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « page deux régions devient une » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-0-2"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Card change de disposition dans une sidebar"><rect width="680" height="240" fill="#F3F4F6"/><rect x="70" y="42" width="170" height="156" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="94" y="66" width="122" height="108" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="112" y="86" width="86" height="9" rx="4.5" fill="#4F46E5" opacity="0.8"/><rect x="112" y="108" width="72" height="6" rx="3" fill="#4B5563" opacity="0.45"/><rect x="112" y="130" width="86" height="28" rx="7" fill="#4F46E5"/><rect x="133" y="141" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="286" y="42" width="324" height="156" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="310" y="66" width="276" height="108" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="326" y="82" width="88" height="76" rx="8" fill="#E0E7FF"/><rect x="432" y="86" width="118" height="9" rx="4.5" fill="#4F46E5" opacity="0.8"/><rect x="432" y="108" width="104" height="6" rx="3" fill="#4B5563" opacity="0.45"/><rect x="432" y="130" width="110" height="28" rx="7" fill="#4F46E5"/><rect x="465" y="141" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/></svg></div><span class="kicker">01 · Niveau</span><h3>Card change de disposition dans une sidebar</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Card.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « <span class="nom-sujet">card</span> change de disposition dans une sidebar » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-0-3"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Groupe d'actions se compacte"><rect width="680" height="240" fill="#F3F4F6"/><rect x="112" y="80" width="236" height="80" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="132" y="106" width="72" height="28" rx="7" fill="#4F46E5"/><rect x="146" y="117" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="214" y="106" width="60" height="28" rx="7" fill="none" stroke="#6B7280"/><rect x="224" y="117" width="40" height="6" rx="3" fill="#111827" opacity="0.55"/><rect x="282" y="106" width="48" height="28" rx="7" fill="none" stroke="#6B7280"/><rect x="286" y="117" width="40" height="6" rx="3" fill="#111827" opacity="0.55"/><path d="M366 120L406 120" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><path d="M406 120L398.1 124.3M406 120L398.1 115.7" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><rect x="426" y="80" width="146" height="80" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="442" y="106" width="70" height="28" rx="7" fill="#4F46E5"/><rect x="455" y="117" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="522" y="106" width="32" height="28" rx="7" fill="none" stroke="#6B7280"/><circle cx="532" cy="120" r="1.8" fill="#111827"/><circle cx="538" cy="120" r="1.8" fill="#111827"/><circle cx="544" cy="120" r="1.8" fill="#111827"/></svg></div><span class="kicker">01 · Niveau</span><h3>Groupe d'actions se compacte</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Composant composite.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « groupe d'actions se compacte » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-0-4"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Mouvement réduit"><rect width="680" height="240" fill="#F3F4F6"/><rect x="188" y="92" width="52" height="28" rx="14" fill="#4F46E5"/><circle cx="226" cy="106" r="11" fill="#ffffff"/><path d="M304 106q42-32 84 0" fill="none" stroke="#0891B2" stroke-width="2.4" stroke-dasharray="5 6"/><path d="M298 82l96 48" stroke="#B91C1C" stroke-width="2.4" stroke-linecap="round"/><circle cx="452" cy="106" r="9" fill="#15803D"/><path d="M448 106l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">01 · Niveau</span><h3>Mouvement réduit</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Environnement.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « mouvement réduit » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-0-5"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Contraste forcé"><rect width="680" height="240" fill="#F3F4F6"/><rect x="210" y="96" width="116" height="28" rx="7" fill="#4F46E5"/><rect x="246" y="107" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><path d="M346 110L388 110" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><path d="M388 110L380.1 114.3M388 110L380.1 105.7" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><rect x="408" y="96" width="116" height="28" rx="7" fill="none" stroke="#111827" stroke-width="2.4"/><rect x="438" y="107" width="56" height="6" rx="3" fill="#111827" opacity="0.9"/></svg></div><span class="kicker">01 · Niveau</span><h3>Contraste forcé</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Environnement.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « contraste forcé » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-1-0"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Réorganiser des métadonnées secondaires"><rect width="680" height="240" fill="#F3F4F6"/><rect x="170" y="72" width="146" height="100" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="186" y="92" width="84" height="8" rx="4" fill="#111827" opacity="0.7"/><rect x="186" y="114" width="106" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="186" y="132" width="64" height="6" rx="3" fill="#4B5563" opacity="0.3"/><path d="M330 122L366 122" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><path d="M366 122L358.1 126.3M366 122L358.1 117.7" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><rect x="384" y="72" width="124" height="100" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="398" y="92" width="72" height="8" rx="4" fill="#111827" opacity="0.7"/><rect x="398" y="114" width="92" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="398" y="132" width="92" height="6" rx="3" fill="#4B5563" opacity="0.3"/><circle cx="538" cy="86" r="9" fill="#15803D"/><path d="M534 86l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">02 · Adaptation de contenu</span><h3>Réorganiser des métadonnées secondaires</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Traiter le cas « Réorganiser des métadonnées secondaires ».</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « réorganiser des métadonnées secondaires » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-1-1"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Regrouper des actions secondaires dans un menu"><rect width="680" height="240" fill="#F3F4F6"/><rect x="176" y="100" width="66" height="28" rx="7" fill="#4F46E5"/><rect x="187" y="111" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="250" y="100" width="56" height="28" rx="7" fill="none" stroke="#6B7280"/><rect x="258" y="111" width="40" height="6" rx="3" fill="#111827" opacity="0.55"/><rect x="314" y="100" width="56" height="28" rx="7" fill="none" stroke="#6B7280"/><rect x="322" y="111" width="40" height="6" rx="3" fill="#111827" opacity="0.55"/><path d="M384 114L420 114" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><path d="M420 114L412.1 118.3M420 114L412.1 109.7" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/><rect x="438" y="80" width="66" height="28" rx="7" fill="#4F46E5"/><rect x="449" y="91" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="438" y="118" width="90" height="68" rx="8" fill="#FFFFFF" stroke="#6B7280"/><rect x="450" y="132" width="62" height="6" rx="3" fill="#111827" opacity="0.6"/><rect x="450" y="148" width="62" height="6" rx="3" fill="#111827" opacity="0.6"/><rect x="450" y="164" width="62" height="6" rx="3" fill="#111827" opacity="0.6"/><circle cx="556" cy="92" r="9" fill="#15803D"/><path d="M552 92l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">02 · Adaptation de contenu</span><h3>Regrouper des actions secondaires dans un menu</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Traiter le cas « Regrouper des actions secondaires dans un menu ».</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « regrouper des actions secondaires dans un menu » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-1-2"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Masquer l'erreur ou la contrainte nécessaire"><rect width="680" height="240" fill="#F3F4F6"/><rect x="238" y="60" width="144" height="120" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="254" y="84" width="110" height="24" rx="6" fill="#FFFFFF" stroke="#6B7280"/><g opacity=".35"><rect x="254" y="124" width="110" height="30" rx="8" fill="#FEE2E2"/><rect x="254" y="124" width="6" height="30" rx="3" fill="#B91C1C"/></g><circle cx="424" cy="100" r="9" fill="#B91C1C"/><path d="M420.5 96.5l7 7M427.5 96.5l-7 7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/></svg></div><span class="kicker">02 · Adaptation de contenu</span><h3>Masquer l'erreur ou la contrainte nécessaire</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Traiter le cas « Masquer l'erreur ou la contrainte nécessaire ».</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « masquer l'erreur ou la contrainte nécessaire » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-1-3"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Transformer un Link en Button"><rect width="680" height="240" fill="#F3F4F6"/><text x="196" y="116" font-size="14" font-family="Inter,ui-sans-serif,sans-serif" fill="#4F46E5">Voir le guide</text><path d="M196 124h92" stroke="#4F46E5" stroke-width="2"/><path d="M314 118L354 118" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/><path d="M354 118L346.1 122.3M354 118L346.1 113.7" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/><rect x="374" y="102" width="112" height="28" rx="7" fill="#4F46E5"/><rect x="408" y="113" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><circle cx="516" cy="116" r="9" fill="#B91C1C"/><path d="M512.5 112.5l7 7M519.5 112.5l-7 7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/></svg></div><span class="kicker">02 · Adaptation de contenu</span><h3>Transformer un Link en Button</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Traiter le cas « Transformer un Link en Button ».</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « transformer un Link en Button » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-1-4"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Icône seule avec nom accessible"><rect width="680" height="240" fill="#F3F4F6"/><rect x="262" y="92" width="46" height="46" rx="10" fill="#FFFFFF" stroke="#6B7280"/><circle cx="281" cy="111" r="8" fill="none" stroke="#111827" stroke-width="2.2"/><path d="M287 117l9 9" stroke="#111827" stroke-width="2.2" stroke-linecap="round"/><rect x="330" y="102" width="94" height="26" rx="13" fill="#F3F4F6" stroke="#E5E7EB"/><text x="344" y="119" font-size="11" font-family="Inter,ui-sans-serif,sans-serif" fill="#4B5563">aria-label</text><circle cx="452" cy="114" r="9" fill="#15803D"/><path d="M448 114l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">02 · Adaptation de contenu</span><h3>Icône seule avec nom accessible</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Traiter le cas « Icône seule avec nom accessible ».</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « icône seule avec nom accessible » sur un écran représentatif du produit.</p></div><details class="accordeon modale-regles"><summary><span>Règles liées</span><small class="modale-source">extraites de ADAPTIVE-UX.md</small></summary><div class="accordeon-corps"><div class="regle"><span class="regle-tag">Règle</span><p>une icône seule n'est pas une abréviation gratuite. Elle exige une icône reconnue dans le</p></div></div></details></template><template id="cas-1-5"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Changer l'ordre DOM pour un rendu visuel"><rect width="680" height="240" fill="#F3F4F6"/><rect x="222" y="92" width="72" height="58" rx="9" fill="#FFFFFF" stroke="#E5E7EB"/><text x="252" y="126" font-size="16" font-family="Inter,ui-sans-serif,sans-serif" fill="#4B5563">1</text><rect x="314" y="92" width="72" height="58" rx="9" fill="#FFFFFF" stroke="#E5E7EB"/><text x="344" y="126" font-size="16" font-family="Inter,ui-sans-serif,sans-serif" fill="#B91C1C">3</text><rect x="406" y="92" width="72" height="58" rx="9" fill="#FFFFFF" stroke="#E5E7EB"/><text x="436" y="126" font-size="16" font-family="Inter,ui-sans-serif,sans-serif" fill="#B91C1C">2</text><circle cx="524" cy="120" r="9" fill="#B91C1C"/><path d="M520.5 116.5l7 7M527.5 116.5l-7 7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/></svg></div><span class="kicker">02 · Adaptation de contenu</span><h3>Changer l'ordre DOM pour un rendu visuel</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Traiter le cas « Changer l'ordre DOM pour un rendu visuel ».</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « changer l'ordre DOM pour un rendu visuel » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-2-0"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : même viewport, conteneur étroit puis large"><rect width="680" height="240" fill="#F3F4F6"/><rect x="120" y="48" width="440" height="148" rx="12" fill="#FFFFFF" stroke="#6B7280"/><rect x="140" y="68" width="112" height="108" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="152" y="80" width="88" height="84" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="162" y="90" width="68" height="34" rx="5" fill="#E0E7FF"/><rect x="162" y="132" width="58" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="272" y="68" width="268" height="108" rx="12" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="5 5"/><rect x="284" y="86" width="244" height="72" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="294" y="94" width="68" height="56" rx="5" fill="#E0E7FF"/><rect x="374" y="102" width="118" height="8" rx="4" fill="#4B5563" opacity="0.5"/><rect x="374" y="122" width="98" height="6" rx="3" fill="#4B5563" opacity="0.35"/></svg></div><span class="kicker">03 · Test</span><h3>même viewport, conteneur étroit puis large</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>États différents quand nécessaire.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « même viewport, conteneur étroit puis large » sur un écran représentatif du produit.</p></div><details class="accordeon modale-regles"><summary><span>Règles liées</span><small class="modale-source">extraites de ADAPTIVE-UX.md</small></summary><div class="accordeon-corps"><div class="regle"><span class="regle-tag">Règle</span><p>un composant ne suppose pas qu'un viewport large implique un conteneur large. Il doit</p></div></div></details></template><template id="cas-2-1"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : texte traduit long"><rect width="680" height="240" fill="#F3F4F6"/><rect x="200" y="94" width="92" height="28" rx="7" fill="#4F46E5"/><rect x="224" y="105" width="44" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="318" y="84" width="184" height="48" rx="9" fill="#4F46E5"/><rect x="334" y="98" width="150" height="6" rx="3" fill="#ffffff" opacity="1"/><rect x="334" y="112" width="112" height="6" rx="3" fill="#ffffff" opacity="1"/><circle cx="532" cy="108" r="9" fill="#15803D"/><path d="M528 108l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">03 · Test</span><h3>texte traduit long</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Aucune perte de fonction.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « texte traduit long » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-2-2"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : zoom / texte agrandi"><rect width="680" height="240" fill="#F3F4F6"/><circle cx="212" cy="100" r="26" fill="none" stroke="#4F46E5" stroke-width="3"/><path d="M232 120l20 20" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/><rect x="308" y="54" width="152" height="132" rx="10" fill="#FFFFFF" stroke="#6B7280"/><rect x="324" y="74" width="116" height="10" rx="5" fill="#111827" opacity="0.7"/><rect x="324" y="100" width="120" height="8" rx="4" fill="#4B5563" opacity="0.45"/><rect x="324" y="120" width="120" height="8" rx="4" fill="#4B5563" opacity="0.45"/><rect x="324" y="140" width="92" height="8" rx="4" fill="#4B5563" opacity="0.45"/><g opacity=".4"><rect x="308" y="196" width="152" height="6" rx="3" fill="#6B7280"/></g><path d="M300 192l166 16" stroke="#B91C1C" stroke-width="2.2" stroke-linecap="round"/></svg></div><span class="kicker">03 · Test</span><h3>zoom / texte agrandi</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Reflow sans défilement bidimensionnel indu.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « zoom / texte agrandi » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-2-3"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : juste avant/après le seuil"><rect width="680" height="240" fill="#F3F4F6"/><path d="M340 44v152" stroke="#6B7280" stroke-width="2" stroke-dasharray="5 5"/><rect x="212" y="84" width="104" height="72" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="224" y="96" width="80" height="22" rx="5" fill="#E0E7FF"/><rect x="224" y="128" width="58" height="6" rx="3" fill="#4B5563" opacity="0.4"/><rect x="366" y="84" width="142" height="72" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="378" y="96" width="46" height="48" rx="5" fill="#E0E7FF"/><rect x="434" y="104" width="62" height="6" rx="3" fill="#4B5563" opacity="0.5"/><circle cx="548" cy="120" r="9" fill="#15803D"/><path d="M544 120l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">03 · Test</span><h3>juste avant/après le seuil</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Bascule stable.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « juste avant/après le seuil » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template><template id="cas-2-4"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : Container Query absente"><rect width="680" height="240" fill="#F3F4F6"/><rect x="236" y="62" width="144" height="116" rx="12" fill="none" stroke="#6B7280" stroke-width="2" stroke-dasharray="5 5"/><text x="258" y="54" font-size="11" font-family="Inter,ui-sans-serif,sans-serif" fill="#4B5563">@container ?</text><rect x="252" y="82" width="110" height="78" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="262" y="92" width="90" height="30" rx="5" fill="#E0E7FF"/><rect x="262" y="132" width="70" height="6" rx="3" fill="#4B5563" opacity="0.4"/><circle cx="420" cy="120" r="9" fill="#15803D"/><path d="M416 120l3 3 5.5-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="kicker">03 · Test</span><h3>Container Query absente</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>État compact viable.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « container Query absente » sur un écran représentatif du produit.</p></div><details class="accordeon modale-regles"><summary><span>Règles liées</span><small class="modale-source">extraites de ADAPTIVE-UX.md</small></summary><div class="accordeon-corps"><div class="regle"><span class="regle-tag">Règle</span><p>une Container Query est le mécanisme par défaut quand <strong>la largeur disponible du composant</strong></p></div></div></details></template><template id="cas-2-5"><div class="modale-illus"><svg viewBox="0 0 680 240" role="img" aria-label="Illustration du cas : conteneurs imbriqués"><rect width="680" height="240" fill="#F3F4F6"/><rect x="180" y="52" width="320" height="140" rx="14" fill="none" stroke="#0891B2" stroke-width="2" stroke-dasharray="6 6" opacity=".45"/><rect x="220" y="76" width="184" height="92" rx="10" fill="none" stroke="#0891B2" stroke-width="2.4"/><rect x="236" y="90" width="152" height="64" rx="13" fill="#FFFFFF" stroke="#E5E7EB"/><rect x="250" y="108" width="102" height="6" rx="3" fill="#4B5563" opacity="0.5"/><circle cx="404" cy="76" r="4" fill="#0891B2"/><text x="414" y="80" font-size="10" font-family="Inter,ui-sans-serif,sans-serif" fill="#0891B2">container-name</text></svg></div><span class="kicker">03 · Test</span><h3>conteneurs imbriqués</h3><div class="modale-bloc"><h4>Quand utiliser cette règle ?</h4><p>Bon <code>container-name</code> ciblé.</p></div><div class="modale-bloc"><h4>Que faire ?</h4><p>Appliquer la règle portée par le propriétaire indiqué dans l’inventaire, puis vérifier le résultat sur un écran assemblé.</p></div><div class="modale-bloc"><h4>Exemple</h4><p>Tester « conteneurs imbriqués » sur un écran représentatif du produit.</p></div><p class="modale-source">Décision non encore reliée à une règle nommée — référence complète : <code>RULES-adaptive.md</code>.</p></template>
+  <dialog class="modale-cas" id="modale-cas" aria-label="Détail du cas d’usage">
+    <button class="modale-fermer" type="button" aria-label="Fermer"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <div class="modale-corps"></div>
+  </dialog></section>
+<section class="panneau prose" id="ui" role="tabpanel" aria-labelledby="tab-ui"><header class="chapeau"><span class="kicker">03 · Spécifications</span><h2>Voir les décisions en action</h2><p class="lead">Les exemples rendent les règles concrètes ; les tokens montrent comment elles se traduisent visuellement.</p></header><div class="separateur-reference"><span class="kicker">Référence complète</span><h3>Spécifications UI détaillées</h3><p>Tokens, mappings, contraintes d’implémentation et niveaux de confiance — pour approfondir ou vérifier l’implémentation.</p></div><blockquote><p>Les Container Queries sont l'outil actuel de la règle portée par <code>ADAPTIVE-UX.md</code>. Ce principe
+n'ajoute aucun breakpoint global : les seuils sont dérivés du contenu de chaque composant.</p></blockquote>
+<h3 id="ui--règle-de-choix">Règle de choix</h3>
+<table><tr><th>Cause de l'adaptation</th><th>Outil</th></tr><tr><td>largeur disponible d'un composant réutilisable</td><td>Size Container Query</td></tr><tr><td>structure globale de la page / fenêtre</td><td>Media Query ou layout fluide</td></tr><tr><td>préférence ou capacité (<code>prefers-reduced-motion</code>, <code>forced-colors</code>, <code>hover</code>)</td><td>Media Query</td></tr><tr><td>disposition qui peut se résoudre naturellement</td><td>Grid/Flex, <code>minmax()</code>, <code>wrap</code>, tailles intrinsèques</td></tr></table>
+<div class="regle"><span class="regle-tag">Règle</span><p>ne pas remplacer un layout intrinsèque qui fonctionne par des seuils. La Container Query
+intervient quand le composant doit réellement changer d'état, pas seulement laisser ses éléments
+revenir à la ligne.</p></div>
+<h3 id="ui--déclaration">Déclaration</h3>
+<p>Le parent qui définit l'espace disponible devient conteneur de requête :</p>
+<pre><code>.card-region {
+  container-type: inline-size;
+  container-name: card-region;
+}
+
+@container card-region (min-width: 30rem) {
+  .card {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}</code></pre>
+<div class="regle"><span class="regle-tag">Règle</span><p>préférer <code>inline-size</code> à <code>size</code> quand seule la largeur logique pilote le composant. Cela évite
+d'isoler inutilement la dimension de bloc.</p></div>
+<div class="regle"><span class="regle-tag">Règle</span><p>nommer le conteneur dès qu'un composant peut être imbriqué dans plusieurs conteneurs de
+requête. Le nom exprime le contrat et évite une dépendance accidentelle au mauvais ancêtre.</p></div>
+<div class="regle"><span class="regle-tag">Règle</span><p>utiliser les unités logiques et relatives (<code>rem</code>, <code>cqi</code>, pourcentages) ; le seuil exact se
+place dans le fichier du composant propriétaire, accompagné de la raison qui l'a fait émerger.</p></div>
+<h3 id="ui--états">États</h3>
+<div class="regle"><span class="regle-tag">Règle</span><p>le CSS de base rend l'état compact viable. Les requêtes successives enrichissent vers
+<code>regular</code>, puis <code>expanded</code> uniquement si ces états existent réellement.</p></div>
+<div class="regle"><span class="regle-tag">Règle</span><p>limiter le nombre de seuils au nombre de changements structurels observables. Un seuil sans
+changement sémantique ou spatial net est supprimé.</p></div>
+<div class="regle"><span class="regle-tag">Règle</span><p>les noms d'état ne deviennent pas nécessairement des props React. Si l'état dépend uniquement
+de la place, CSS le calcule ; l'API n'oblige pas le consommateur à synchroniser JavaScript et layout.</p></div>
+<h3 id="ui--divulgation-et-accessibilité">Divulgation et accessibilité</h3>
+<div class="regle"><span class="regle-tag">Règle</span><p><code>display: none</code> n'est appliqué qu'à du contenu secondaire dont l'absence a été autorisée dans
+la couche UX. Une action essentielle reste accessible, éventuellement regroupée dans un menu.</p></div>
+<div class="regle"><span class="regle-tag">Règle</span><p>le DOM conserve un ordre de lecture logique dans tous les états. CSS Grid peut déplacer
+visuellement sans réordonner le sens ; si le sens change, la structure doit être repensée.</p></div>
+<div class="regle"><span class="regle-tag">Règle</span><p>une version icône seule garde son nom accessible. Le label peut être visuellement masqué avec
+la technique commune du système, pas supprimé du nom accessible.</p></div>
+<h3 id="ui--media-queries-qui-restent-légitimes">Media Queries qui restent légitimes</h3>
+<pre><code>@media (prefers-reduced-motion: reduce) {
+  .adaptive-component {
+    transition-duration: 0s;
+  }
+}
+
+@media (forced-colors: active) {
+  .adaptive-component {
+    border-color: CanvasText;
+  }
+}</code></pre>
+<p>Ces requêtes décrivent une préférence ou un mode de rendu global. Elles ne concurrencent pas les
+Container Queries de taille.</p>
+<h3 id="ui--test-d-implémentation">Test d'implémentation</h3>
+<ul><li>fixer le viewport, redimensionner uniquement le conteneur ;</li><li>tester chaque état avec les textes les plus longs ;</li><li>vérifier juste sous, sur et juste au-dessus de chaque seuil ;</li><li>vérifier le focus avant et après une bascule ;</li><li>inspecter les conteneurs imbriqués et le <code>container-name</code> résolu ;</li><li>vérifier que l'état compact reste utilisable si les règles <code>@container</code> sont absentes.</li></ul>
+<h3 id="ui--sources-et-niveau-de-confiance">Sources et niveau de confiance</h3>
+<table><tr><th>Affirmation</th><th>Source</th><th>Confiance</th></tr><tr><td><code>container-type: inline-size</code> établit un conteneur pour les requêtes sur l'axe inline</td><td><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries" target="_blank" rel="noopener">MDN — CSS container queries</a></td><td>Établi</td></tr><tr><td>Les conteneurs peuvent être nommés et ciblés par <code>@container</code></td><td><a href="https://www.w3.org/TR/css-contain-3/" target="_blank" rel="noopener">CSS Containment Module Level 3</a></td><td>Normatif</td></tr><tr><td>Base compacte + enrichissement progressif</td><td>Décision interne de robustesse, cohérente avec progressive enhancement</td><td>Établi comme stratégie interne</td></tr></table></section>
+<section class="panneau prose" id="decisions" role="tabpanel" aria-labelledby="tab-decisions"><header class="chapeau"><span class="kicker">04 · Journal du sujet</span><h2>Comment ce sujet a évolué</h2><p class="lead">Ancienne règle → nouvelle règle → pourquoi : les arbitrages qui ont façonné ce sujet, datés.</p></header><div class="decision"><span class="date">2026-07-20</span><h3>Interaction Language, Adaptive Architecture et Link</h3><ul><li><strong>Fichiers</strong> : nouvelles fondations <code>interaction</code> et <code>adaptive</code>, nouveau composant <code>link</code>, trois inventaires de couverture ; Button, Input, Card et Spacing reliés ; index de DESIGN étendu sans nouveau token.</li><li><strong>Constat</strong> : le corpus portait déjà plusieurs fragments justes — Button ≠ Link, Input délimité, Card statique sans ombre, <span class="nom-sujet">elevation</span> comme signal — mais aucun propriétaire ne les réunissait en langage. Le responsive des composants restait piloté par <code>breakpoint.mobile</code>, donc par la fenêtre, même quand leur espace réel venait d'une sidebar, d'une modale ou d'une grille.</li><li><strong>Décision Interaction</strong> : la reconnaissance du rôle précède le style. Agir, naviguer, saisir, choisir, consulter et signaler ont des promesses distinctes. La matérialité est fonctionnelle : bordure, fond, forme, état, mouvement ou profondeur peuvent renforcer le rôle, mais aucune ombre, inset ou animation n'est imposé. La couleur et le hover ne portent jamais seuls l'information.</li><li><strong>Décision Adaptive</strong> : « la fenêtre définit la page ; le conteneur définit le composant ». Container Queries par défaut quand l'espace disponible du composant cause l'adaptation ; Media Queries maintenues pour la structure globale, l'impression, le mouvement réduit, le contraste forcé et les capacités d'entrée. Les seuils sont dérivés du contenu et les états se nomment compact/regular/expanded, jamais mobile/tablet/desktop.</li><li><strong>Décision Link</strong> : la dette « lien dans le texte » devient un composant documenté. Un Link promet une destination ; un Button promet une action. Le soulignement inline, le but du lien, les téléchargements, les nouveaux contextes et le lien étendu d'une Card ont désormais un propriétaire.</li><li><strong>Pourquoi aucun token</strong> : les besoins visuels se résolvent déjà avec couleur, typographie, bordure, icône, <span class="nom-sujet">motion</span> et élévation. Ajouter des tokens « tactile » aurait transformé une loi d'affordance en thème graphique et dupliqué les propriétaires existants.</li><li><strong>Condition de validation</strong> : éprouver sur un écran réel la coexistence d'un même composant dans deux largeurs de conteneur au même viewport, puis tester la reconnaissance en niveaux de gris, sans hover et au clavier.</li></ul></div><p><a href="../pages/decisions.html">→ Le journal complet</a></p></section></div><script>
+(function(){
+  document.documentElement.classList.add('js');
+  var _pFrag = Array.prototype.slice.call(document.querySelectorAll('.panneau[tabindex="0"]'));
+  _pFrag.forEach(function(p){ p.removeAttribute('tabindex'); });
+  window.addEventListener('load', function(){ _pFrag.forEach(function(p){ p.setAttribute('tabindex','0'); }); });
+  function init(){
+  var onglets = Array.prototype.slice.call(document.querySelectorAll('.onglets [data-onglet]'));
+  var panneaux = Array.prototype.slice.call(document.querySelectorAll('.panneau'));
+  if (!onglets.length) return;
+  var espion = null;
+  function armerEspion(){
+    if (espion) { espion.disconnect(); espion = null; }
+    if (!('IntersectionObserver' in window)) return;
+    var actif = document.querySelector('.panneau.actif');
+    var liens = Array.prototype.slice.call(document.querySelectorAll('.rail-groupe.actif .rail-lien'));
+    if (!actif || !liens.length) return;
+    var parId = {};
+    liens.forEach(function(l){ parId[l.getAttribute('href').slice(1)] = l; });
+    espion = new IntersectionObserver(function(entrees){
+      entrees.forEach(function(en){
+        if (en.isIntersecting && parId[en.target.id]) {
+          liens.forEach(function(l){ l.classList.remove('actif'); });
+          parId[en.target.id].classList.add('actif');
+        }
+      });
+    }, { rootMargin: '-8% 0px -72% 0px' });
+    actif.querySelectorAll('h3[id], h4[id]').forEach(function(t){ espion.observe(t); });
+  }
+  function activer(id, focus){
+    if (!document.getElementById(id)) id = onglets[0].dataset.onglet;
+    onglets.forEach(function(o){ var actif = o.dataset.onglet === id; o.classList.toggle('actif', actif); o.setAttribute('aria-selected', actif ? 'true' : 'false'); o.setAttribute('tabindex', actif ? '0' : '-1'); if (actif && focus) o.focus(); });
+    panneaux.forEach(function(p){ p.classList.toggle('actif', p.id === id); });
+    armerEspion();
+    return id;
+  }
+  function choisir(o, focus){ history.replaceState(null, '', '#' + o.dataset.onglet); activer(o.dataset.onglet, focus); }
+  onglets.forEach(function(o, i){
+    o.addEventListener('click', function(e){ e.preventDefault(); choisir(o, false); });
+    o.addEventListener('keydown', function(e){
+      var n = onglets.length, j = -1;
+      switch (e.key) {
+        case 'ArrowRight': j = (i + 1) % n; break;
+        case 'ArrowLeft':  j = (i - 1 + n) % n; break;
+        case 'Home':       j = 0; break;
+        case 'End':        j = n - 1; break;
+        case 'Enter': case ' ': case 'Spacebar': e.preventDefault(); choisir(o, false); return;
+        default: return;
+      }
+      e.preventDefault(); choisir(onglets[j], true);
+    });
+  });
+  // hash au chargement : soit un id de panneau, soit un élément à l'intérieur d'un panneau
+  var h = location.hash.slice(1);
+  var cible = h ? document.getElementById(h) : null;
+  if (cible && cible.closest && cible.closest('.panneau')) {
+    var pan = cible.closest('.panneau');
+    activer(pan.id);
+    if (pan.id !== h) setTimeout(function(){ cible.scrollIntoView(); }, 0);
+  } else {
+    activer(h || onglets[0].dataset.onglet);
+  }
+  }
+  // le rail vit après <main> : attendre que tout le DOM existe
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+<script>
+document.querySelectorAll('.btn-copier').forEach(function(b){
+  b.addEventListener('click', function(){
+    var el = document.getElementById(b.dataset.bundle);
+    var brut = el.textContent.replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&amp;/g,'&');
+    function ok(){ b.textContent = 'Copié ✓'; setTimeout(function(){ b.textContent = 'Copier le bundle pour l’IA'; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(brut).then(ok, function(){ replo(); }); }
+    else replo();
+    function replo(){ var ta=document.createElement('textarea'); ta.value=brut; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); ok(); }
+  });
+});
+</script>
+<script>
+(function(){
+  function initModal(){
+    var dial = document.getElementById('modale-cas');
+    if (!dial || !dial.showModal) return;
+    function ouvrir(btn){
+      var tpl = document.getElementById(btn.dataset.tpl);
+      if (!tpl) return;
+      var corps = dial.querySelector('.modale-corps');
+      corps.innerHTML = '';
+      corps.appendChild(tpl.content.cloneNode(true));
+      dial.showModal();
+    }
+    document.querySelectorAll('.cas-carte').forEach(function(b){
+      b.addEventListener('click', function(){ ouvrir(b); });
+    });
+    dial.querySelector('.modale-fermer').addEventListener('click', function(){ dial.close(); });
+    dial.addEventListener('click', function(e){ if (e.target === dial) dial.close(); });
+    // lien profond : #cas-i-j ouvre l'onglet Cas d'usage puis le panneau du cas
+    var h = location.hash.slice(1);
+    if (/^cas-\d+-\d+$/.test(h)) {
+      var btn = document.querySelector('.cas-carte[data-tpl="' + h + '"]');
+      if (btn) setTimeout(function(){ ouvrir(btn); }, 60);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initModal);
+  else initModal();
+})();
+</script><p class="pied">Généré par <code>tools/genere-site.js</code> le 2026-07-21 — depuis l'atelier (DESIGN.md 1.28.0). Ce site n'est pas une source : <a href="../llms.txt">llms.txt</a>.</p></main></div><script>(function(){var b=document.querySelector('.hamburger'),n=document.getElementById('nav-lateral'),s=document.querySelector('.scrim-nav');if(!b||!n||!s)return;function ouvre(o){document.body.classList.toggle('nav-ouvert',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer la navigation':'Ouvrir la navigation');if(o){s.hidden=false;}else{setTimeout(function(){if(!document.body.classList.contains('nav-ouvert'))s.hidden=true;},220);}}b.addEventListener('click',function(){ouvre(!document.body.classList.contains('nav-ouvert'));});s.addEventListener('click',function(){ouvre(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('nav-ouvert')){ouvre(false);b.focus();}});n.addEventListener('click',function(e){if(e.target.closest('a'))ouvre(false);});})();</script></body></html>

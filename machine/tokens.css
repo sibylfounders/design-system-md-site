@@ -1,0 +1,115 @@
+/* dist/tokens.css — GÉNÉRÉ par tools/genere-tokens.js depuis atelier/core/DESIGN.md (version 1.28.0). NE PAS ÉDITER À LA MAIN : régénérer avec `node tools/genere-tokens.js`. */
+:root {
+  /* colors */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #0891B2;
+  --color-secondary: #E0E7FF;
+  --color-secondary-hover: #C7D2FE;
+  --color-on-secondary: #3730A3;
+  --color-danger: #B91C1C;
+  --color-danger-hover: #991B1B;
+  --color-danger-subtle: #FEE2E2;
+  --color-danger-subtle-hover: #FBCFCF;
+  --color-success: #15803D;
+  --color-success-subtle: #DCFCE7;
+  --color-info: #1D4ED8;
+  --color-info-subtle: #DBEAFE;
+  --color-warning: #92400E;
+  --color-warning-hover: #78350F;
+  --color-warning-subtle: #FEF3C7;
+  --color-warning-subtle-hover: #FDE68A;
+  --color-background: #FFFFFF;
+  --color-surface: #F3F4F6;
+  --color-surface-hover: #E5E7EB;
+  --color-surface-contrast: #1C1C1E;
+  --color-text-primary: #111827;
+  --color-text-secondary: #4B5563;
+  --color-text-muted: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-border-strong: #6B7280;
+  --color-neutral-strong: #111827;
+  --color-neutral-strong-hover: #1F2937;
+  /* spacing */
+  --spacing-base: 4px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+  --spacing-section: 80px;
+  /* scale */
+  --scale-compact: 32px;
+  --scale-base: 40px;
+  --scale-expanded: 48px;
+  --scale-desktop-min: 36px;
+  /* radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+  /* elevation */
+  --elevation-none: none;
+  --elevation-raised: 0 1px 3px rgba(17, 24, 39, 0.10);
+  --elevation-overlay: 0 4px 12px rgba(17, 24, 39, 0.14);
+  /* media_ratio */
+  --media-ratio-landscape: 16 / 9;
+  --media-ratio-square: 1 / 1;
+  /* breakpoint */
+  --breakpoint-mobile: 480px;
+  /* measure */
+  --measure-reading-max: 70ch;
+  /* border */
+  --border-focus-width: 2px;
+  --border-focus-offset: 2px;
+  /* icon */
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --icon-stroke: 1.5px;
+  /* motion */
+  --motion-fast: 100ms;
+  --motion-base: 200ms;
+  --motion-slow: 300ms;
+  --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --motion-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --motion-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-expressive: 700ms;
+  --motion-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --motion-celebration: 1200ms;
+  /* grid */
+  --grid-container-narrow: 480px;
+  --grid-container-default: 1024px;
+  --grid-container-wide: 1440px;
+  --grid-item-min: 256px;
+  /* typography */
+  --type-display-font-family: "Geist";
+  --type-display-font-size: 48px;
+  --type-display-font-weight: 500;
+  --type-display-line-height: 1.1;
+  --type-body-font-family: "Geist";
+  --type-body-font-size: 16px;
+  --type-body-font-weight: 400;
+  --type-body-line-height: 1.6;
+  --type-body-small-font-family: "Geist";
+  --type-body-small-font-size: 14px;
+  --type-body-small-font-weight: 400;
+  --type-body-small-line-height: 1.5;
+  --type-label-mono-font-family: "JetBrains Mono";
+  --type-label-mono-font-size: 12px;
+  --type-label-mono-font-weight: 600;
+  --type-label-mono-line-height: 1.2;
+  --type-label-font-family: "Inter";
+  --type-label-font-size: 12px;
+  --type-label-font-weight: 600;
+  --type-label-line-height: 1.2;
+  --type-headings-h1: clamp(2rem, 1.67rem + 1.67vw, 3rem);
+  --type-headings-h2: clamp(1.5rem, 1.33rem + 0.83vw, 2rem);
+  --type-headings-h3: clamp(1.25rem, 1.17rem + 0.42vw, 1.5rem);
+  --type-headings-h4: clamp(1.125rem, 1.08rem + 0.21vw, 1.25rem);
+  --type-headings-h5: clamp(1rem, 0.96rem + 0.21vw, 1.125rem);
+  --type-headings-h6: clamp(0.875rem, 0.83rem + 0.21vw, 1rem);
+  --type-fallback-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --type-fallback-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace;
+}

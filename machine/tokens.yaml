@@ -1,0 +1,143 @@
+# dist/tokens.yaml — GÉNÉRÉ par tools/genere-tokens.js depuis DESIGN.md v1.28.0 (frontmatter, valeurs uniquement).
+# NE PAS ÉDITER À LA MAIN : régénérer avec `node tools/genere-tokens.js`. Source de vérité : DESIGN.md.
+
+colors:
+  primary: "#4F46E5"
+  primary-hover: "#4338CA" # état hover du fond primary — un cran plus sombre, même teinte
+  on-primary: "#FFFFFF"
+  accent: "#0891B2" # recalibré (était #06B6D4) : focus ring à 3.68:1 sur fond blanc, ≥ 3:1 WCAG 1.4.11
+  secondary: "#E0E7FF" # ajouté en 1.12.0 — emphase intermédiaire de la famille primary : fond doux pour actions et insignes secondaires. Jamais un état sémantique (guardrail COLOR), et ne délimite jamais seul (1.23:1 sur blanc) : toujours porté par un contenu on-secondary
+  secondary-hover: "#C7D2FE" # état hover du fond secondary — un cran plus soutenu, même teinte
+  on-secondary: "#3730A3" # texte/icône sur secondary : 8.06:1 sur secondary, 6.66:1 sur secondary-hover — ≥ 4.5:1 partout où il porte du texte
+  danger: "#B91C1C" # recalibré (était #DC2626) : 5.30:1 sur danger-subtle, 6.47:1 sur blanc — ≥ 4.5:1 partout où il porte du texte
+  danger-hover: "#991B1B" # état hover du fond destructive plein (style filled)
+  danger-subtle: "#FEE2E2"
+  danger-subtle-hover: "#FBCFCF" # ajouté en 1.21.0 — hover du fond destructive subtil (style lighter) : danger reste ≥ 4.5:1 (4.60:1). Calibré (un #FECACA « red-200 » naïf tombait à 4.47:1, sous le seuil)
+  success: "#15803D" # recalibré en 1.4.0 (était #16A34A) : 5.02:1 sur blanc, 4.57:1 sur success-subtle — success devient un token de texte avec l'alert, l'ancienne valeur était à 3.30:1 sur blanc
+  success-subtle: "#DCFCE7" # ajouté en 1.4.0 — fond de l'alert success, sur le modèle danger-subtle/warning-subtle
+  info: "#1D4ED8" # ajouté en 1.4.0 — tone info de l'alert : 6.70:1 sur blanc, 5.49:1 sur info-subtle. Volontairement distinct d'accent (guardrail : jamais la palette de marque pour un état sémantique)
+  info-subtle: "#DBEAFE" # ajouté en 1.4.0 — fond de l'alert info
+  warning: "#92400E" # recalibré (était #D97706) : 6.37:1 sur warning-subtle, 7.09:1 sur blanc, 7.09:1 en blanc dessus quand il devient fond plein (style filled) — ambre profond qui se comporte comme un texte ET tient comme fond
+  warning-hover: "#78350F" # ajouté en 1.21.0 — hover du fond warning plein (style filled) : un cran plus sombre, blanc dessus à 9.07:1
+  warning-subtle: "#FEF3C7"
+  warning-subtle-hover: "#FDE68A" # état hover du fond warning subtil (style lighter)
+  background: "#FFFFFF"
+  surface: "#F3F4F6" # recalibré (était #F9FAFB) : distinction zone de collection / carte doublée (1.05:1 → 1.10:1), cf. F11
+  surface-hover: "#E5E7EB" # remplissage hover des styles sans fond au repos (stroke, ghost) — ~10% de teinte, l'équivalent d'un state layer
+  surface-contrast: "#1C1C1E" # ajouté en 1.7.0 — panneau sombre de MISE EN AVANT (encart console/dashboard flottant sur fond clair, panneau central d'un stepper) ; jamais la surface de repos par défaut (rôle de `surface`, inchangée). Texte dessus : `background` ou `on-primary`. Provenance : cf. DECISIONS.md
+  text-primary: "#111827"
+  text-secondary: "#4B5563"
+  text-muted: "#9CA3AF"
+  border: "#E5E7EB"
+  border-strong: "#6B7280" # recalibré (était #D1D5DB) : 4.83:1 sur blanc — une bordure qui délimite seule un composant doit tenir 3:1 (WCAG 1.4.11)
+  neutral-strong: "#111827" # ajouté en 1.21.0 — fond plein du tone NEUTRE en action (bouton « noir », style filled) : blanc dessus à 17.74:1. Même valeur que text-primary (le neutre le plus soutenu de la palette), mais rôle distinct : un aplat d'action, pas du texte
+  neutral-strong-hover: "#1F2937" # ajouté en 1.21.0 — hover du fond neutre plein (style filled) : un cran plus clair, blanc dessus à 14.68:1
+
+typography:
+  display:
+    fontFamily: "Geist"
+    fontSize: "48px"
+    fontWeight: 500
+    lineHeight: "1.1"
+  body:
+    fontFamily: "Geist"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: "1.6"
+  body-small: # ajouté en 1.19.0 — texte fonctionnel PLUS PETIT que le corps (helper, message d'erreur, compteur, légende) : le cran ~14 px manquant entre label (12 px, interface) et body (16 px). Réservé aux textes qui NE SONT PAS des champs de saisie (la règle « jamais sous 16 px » vise l'input, pas son helper). Révélé par le pilote externe 2026-07-16. Cf. DECISIONS.md.
+    fontFamily: "Geist"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: "1.5"
+  label-mono:
+    fontFamily: "JetBrains Mono"
+    fontSize: "12px"
+    fontWeight: 600
+    lineHeight: "1.2"
+    note: "Réservé aux DONNÉES techniques : blocs de tokens, code, attributions de fichiers, niveaux de confiance — plus aux étiquettes d'interface depuis 1.8.0 (cf. typography.label)"
+  label: # ajouté en 1.8.0 — étiquette d'INTERFACE (pastilles, badges, kickers, étiquettes de cellules) : une linéale dédiée, lisible en capitales, là où le mono ne l'était pas (retour d'usage, cf. DECISIONS.md)
+    fontFamily: "Inter"
+    fontSize: "12px"
+    fontWeight: 600
+    lineHeight: "1.2"
+  headings: # ajouté en 1.6.0 (fondation typographie) — tailles FLUIDES : clamp(min, fixe-rem + pente-vw, max), rem partout (jamais px seul), ratio max/min ≤ 2.5 par échelon (garde-fou WCAG 1.4.4, cf. TYPOGRAPHY-UX.md — point débattu)
+    h1: "clamp(2rem, 1.67rem + 1.67vw, 3rem)" # 32→48px : le max rejoint display
+    h2: "clamp(1.5rem, 1.33rem + 0.83vw, 2rem)" # 24→32px
+    h3: "clamp(1.25rem, 1.17rem + 0.42vw, 1.5rem)" # 20→24px
+    h4: "clamp(1.125rem, 1.08rem + 0.21vw, 1.25rem)" # 18→20px
+    h5: "clamp(1rem, 0.96rem + 0.21vw, 1.125rem)" # 16→18px
+    h6: "clamp(0.875rem, 0.83rem + 0.21vw, 1rem)" # 14→16px
+  fallback: # ajouté en 1.6.0 — piles de secours : la page doit rester composée si Geist / JetBrains Mono ne chargent pas (polices non embarquées)
+    sans: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    mono: "ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace"
+
+spacing:
+  base: "4px"
+  xs: "4px"
+  sm: "8px"
+  md: "16px"
+  lg: "24px" # sert aussi de padding interne des cartes/panneaux — un "card-padding" externe de 24px recoupe ce token, ne pas en créer un second (constat 1.7.0, cf. DECISIONS.md)
+  xl: "40px"
+  section: "80px" # ajouté en 1.7.0 — rythme vertical des sections de page (20 × base = 2 × xl) — provisionné pour les pages/gabarits consommateurs de la charte. Provenance : cf. DECISIONS.md
+
+scale:
+  compact: "32px"
+  base: "40px"
+  expanded: "48px"
+  desktop-min: "36px" # ajouté en 1.5.0 — hauteur interactive minimale sur desktop (cf. BUTTON-UI responsive) ; le pendant desktop du 44px tactile
+
+breakpoint:
+  mobile: "480px" # ajouté en 1.5.0 — bascule mobile/desktop partagée (grille de cartes → 1 colonne, boutons primaires full-width)
+
+measure: # ajouté en 1.6.0 (fondation typographie)
+  reading-max: "70ch" # mesure de lecture maximale du texte courant — dans la fourchette classique ~45-75 caractères/ligne ; un texte fluide sans max-width casse cette mesure sur grand écran (cf. TYPOGRAPHY-UX.md)
+
+radius: # renommé depuis "rounded" en 1.3.0 — les *-UI.md (et la prose de ce fichier) référencaient déjà radius.*, c'est le frontmatter qui était en décalage (F01)
+  sm: "4px"
+  md: "8px"
+  lg: "12px" # ajouté en 1.20.0 — cran CONTENEUR : sépare le rayon des conteneurs (card, alert) de celui des contrôles (bouton/input à radius.sm/md). Révélé par le stress-test 2026-07-17 (une maquette déclarait carte 16 / contrôle 8 — intention inexprimable sans un cran conteneur, un thème ne créant pas de nom). Convergence Atlassian (conteneurs/modales ~12px). L'imbrication reste concentrique (contrôle md 8px dans une carte lg 12px : interne < externe). Cf. DECISIONS.md.
+  pill: "9999px"
+
+elevation:
+  none: "none"
+  raised: "0 1px 3px rgba(17, 24, 39, 0.10)"
+  overlay: "0 4px 12px rgba(17, 24, 39, 0.14)"
+
+media_ratio:
+  landscape: "16 / 9"
+  square: "1 / 1"
+
+border: # ajouté en 1.9.0 (fondation border) — le focus ring de bouton/input/card n'avait que sa couleur (color.accent) : largeur et écart étaient des déductions silencieuses
+  focus-width: "2px" # largeur de l'anneau de focus — implémenté en outline, jamais en border (pas de layout shift) ; convention Atlassian (border.width.focused)
+  focus-offset: "2px" # écart entre le composant et l'anneau — le ring s'AJOUTE à la bordure d'état, il ne la remplace pas (cf. BORDER-UX.md)
+
+icon: # ajouté en 1.10.0 (fondation iconography) — les tailles d'icônes étaient déduites silencieusement par 4 composants
+  sm: "16px" # dense, inline, chevrons
+  md: "20px" # défaut — apparié au corps typography.body 16px (modèle Carbon : 20 ↔ 16)
+  lg: "24px" # icon-only lg, media fallback, zones aérées
+  stroke: "1.5px" # trait constant de toute la bibliothèque d'icônes — décision d'identité fixée ici, comme les polices (convergence Atlassian/Polaris)
+
+motion: # ajouté en 1.11.0 (fondation motion) — durées et courbes des micro-interactions ; tout le système reste sous ~400ms (au-delà : perçu lent, cf. MOTION-UX.md)
+  fast: "100ms" # feedback : hover, press, changements de couleur/bordure — au seuil du perçu-instantané (~100ms, Nielsen)
+  base: "200ms" # continuité locale : chevron, apparition, dépliage
+  slow: "300ms" # grandes surfaces — provisionné (panneaux, futurs superposés)
+  ease-out: "cubic-bezier(0, 0, 0.2, 1)" # ce qui entre décélère
+  ease-in: "cubic-bezier(0.4, 0, 1, 1)" # ce qui sort accélère — et prend le cran de durée inférieur de son entrée
+  ease-in-out: "cubic-bezier(0.4, 0, 0.2, 1)" # ce qui bouge sur place (chevron, dépliage)
+  # Cran EXPRESSIF (ajouté en 1.22.0, langage E-motion) — le « chemin sanctionné » que MOTION-UX déclare paramétrable.
+  # RÉSERVÉ aux moments MÉRITÉS, sous budget de rareté (cf. EMOTION-UX.md). Les contraintes WCAG de motion tiennent (reduced-motion, transform/opacity, pas de flash) : seul le parti pris « productif seulement » est relevé.
+  expressive: "700ms" # beat d'un moment expressif — volontairement au-delà de la borne ~400ms du registre productif
+  spring: "cubic-bezier(0.34, 1.56, 0.64, 1)" # courbe à léger DÉPASSEMENT (overshoot) — le « caractère » d'E-motion ; interdite hors moment mérité
+  celebration: "1200ms" # plafond DUR d'une séquence chorégraphiée complète (set-piece signature, ex : l'avion en papier). Au-delà, perçu comme un blocage
+
+grid: # ajouté en 1.18.0 (fondation grid/layout) — largeurs de conteneur structurelles ; le pilote externe 2026-07-16 a montré (2 occurrences) qu'un écran mono-colonne n'avait aucun token de largeur et détournait breakpoint.mobile. Distinct de measure.reading-max (mesure de lecture du texte) et de breakpoint (points de bascule) : ici, la max-width d'un conteneur de page. La grille de colonnes vit désormais dans le pattern collection (COLLECTION-UX/UI, 2026-07-21) — item-min ci-dessous est sa seule valeur. Cf. DECISIONS.md 2026-07-16.
+  container-narrow: "480px" # formulaire, auth, création de compte — mono-colonne focalisée. Même valeur numérique que breakpoint.mobile, rôle distinct (max-width d'un conteneur, pas point de bascule) — deux tokens car deux rôles.
+  container-default: "1024px" # page de contenu ou d'app standard (convergence GOV.UK ~1020, Material window size classes)
+  container-wide: "1440px" # dashboard, collection dense, tableau large (Carbon borne à 1584 en 16 colonnes)
+  item-min: "256px" # ajouté en 1.27.0 (pattern collection) — largeur MINIMALE d'un item de grille intrinsèque (64 × la grille de base de 4px) : les colonnes émergent de repeat(auto-fill, minmax(min(100%, item-min), 1fr)), jamais d'un nombre par appareil. Cf. COLLECTION-UI.md, DECISIONS.md 2026-07-21.
+
+# Guardrails (rappel — arbitrés dans DESIGN.md, cf. RULES-* pour le détail) :
+# - Jamais primary/accent pour un état sémantique — danger/success/warning/info ont leurs tokens.
+# - Bordure délimitante (seul signal d'un composant interactif) → border-strong (3:1) ; décorative → border.
+# - Jamais de valeur brute (hex, px) hors DESIGN.md. Contraste vérifié : node tools/test-rendu.js (mainteneur, au build) ; node theme-gate.mjs (consommateur qui re-thématise — livré ici dans dist/).
+# - L'échelle d'espacement est fermée ; les états ne changent ni le trait ni le rayon ; repos à plat ; reduced-motion obligatoire.

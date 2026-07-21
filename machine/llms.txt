@@ -1,0 +1,38 @@
+# Design System MD — index pour les IA
+
+> Couche d’intelligence de conception compilée en règles consommables — deux modes : générer de l’UI conforme, auditer une interface existante au-dessus d’un design system hôte.
+> Protocole de consommation : machine/CLAUDE.md (à lire en premier).
+> Tokens : machine/tokens.yaml. Un RULES-<sujet>.md par sujet — lire uniquement celui du build en cours.
+> Téléchargement : downloads/design-system-md.zip. Guide : pages/installation.html.
+
+## Protocole et tokens
+- machine/CLAUDE.md
+- machine/tokens.yaml
+- machine/tokens.css
+
+## Règles par sujet
+- machine/RULES-border.md — fondation border
+- machine/RULES-color.md — fondation color
+- machine/RULES-elevation.md — fondation elevation
+- machine/RULES-grid.md — fondation grid
+- machine/RULES-iconography.md — fondation iconography
+- machine/RULES-radius.md — fondation radius
+- machine/RULES-spacing.md — fondation spacing
+- machine/RULES-typography.md — fondation typography
+- machine/RULES-emotion.md — langage emotion
+- machine/RULES-interaction.md — langage interaction
+- machine/RULES-motion.md — langage motion
+- machine/RULES-voice.md — langage voice
+- machine/RULES-accessibility.md — principe accessibility
+- machine/RULES-adaptive.md — principe adaptive
+- machine/RULES-cognitive-load.md — principe cognitive-load
+- machine/RULES-performance.md — principe performance
+- machine/RULES-alert.md — composant alert
+- machine/RULES-button.md — composant button
+- machine/RULES-card.md — composant card
+- machine/RULES-input.md — composant input
+- machine/RULES-link.md — composant link
+- machine/RULES-toast.md — composant toast
+- machine/RULES-collection.md — pattern collection
+- machine/RULES-form.md — pattern form
+- machine/RULES-creation-compte.md — flow creation-compte
