@@ -179,6 +179,9 @@ aside.rail > .rail-groupe{border-left:1px solid var(--border);padding-left:16px;
 .usage-couleur > header{margin-bottom:var(--sp-sm);}
 .usage-couleur h3{margin:0 0 3px;font-size:1.06rem;}
 .usage-couleur > header p{margin:0;color:var(--text-2);font-size:.9em;max-width:70ch;}
+.roles-liste{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--sp-xs) var(--sp-sm);}
+.roles-liste code{font-size:.9em;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:2px 8px;}
+.note-agnostique{color:var(--text-2);font-size:.92em;max-width:74ch;border-left:2px solid var(--border);padding-left:var(--sp-md);margin:0 0 var(--sp-lg);}
 .gammes{display:flex;flex-direction:column;gap:22px;margin:var(--sp-md) 0 var(--sp-lg);}
 .gamme-tete{display:flex;align-items:baseline;gap:10px;margin-bottom:7px;}
 .gamme-tete b{font-size:.98rem;}
