@@ -1,4 +1,4 @@
-/* dist/tokens.css — GÉNÉRÉ par tools/genere-tokens.js depuis atelier/core/DESIGN.md (version 1.28.0). NE PAS ÉDITER À LA MAIN : régénérer avec `node tools/genere-tokens.js`. */
+/* dist/tokens.css — GÉNÉRÉ par tools/genere-tokens.js depuis atelier/core/DESIGN.md (version 1.31.0). NE PAS ÉDITER À LA MAIN : régénérer avec `node tools/genere-tokens.js`. */
 :root {
   /* colors */
   --color-primary: #4F46E5;
@@ -58,6 +58,8 @@
   --media-ratio-square: 1 / 1;
   /* breakpoint */
   --breakpoint-mobile: 480px;
+  --breakpoint-tablet: 1024px;
+  --breakpoint-desktop: 1280px;
   /* measure */
   --measure-reading-max: 70ch;
   /* border */
@@ -83,6 +85,20 @@
   --grid-container-default: 1024px;
   --grid-container-wide: 1440px;
   --grid-item-min: 256px;
+  --grid-rail-nav: 280px;
+  --grid-rail-tools: 320px;
+  /* z-index */
+  --z-sticky: 100;
+  --z-overlay: 1000;
+  --z-popover: 1100;
+  --z-toast: 1200;
+  --z-tooltip: 1300;
+  /* overlay */
+  --overlay-scrim: rgba(17, 24, 39, 0.5);
+  /* touch */
+  --touch-target-min: 24px;
+  --touch-target-comfortable: 44px;
+  --touch-target-spacing: 8px;
   /* typography */
   --type-display-font-family: "Geist";
   --type-display-font-size: 48px;

@@ -1,5 +1,5 @@
 {
-  "$description": "Tokens du design system — export DTCG pour l'import de variables Figma. Généré depuis DESIGN.md 1.28.0.",
+  "$description": "Tokens du design system — export DTCG pour l'import de variables Figma. Généré depuis DESIGN.md 1.31.0.",
   "color": {
     "primary": {
       "$type": "color",
@@ -192,6 +192,14 @@
     "mobile": {
       "$type": "dimension",
       "$value": "480px"
+    },
+    "tablet": {
+      "$type": "dimension",
+      "$value": "1024px"
+    },
+    "desktop": {
+      "$type": "dimension",
+      "$value": "1280px"
     }
   },
   "measure": {

@@ -1,6 +1,6 @@
 ---
 name: "Documentation contextuelle UX/UI"
-version: "1.28.0" # 1.28.0 : index des principes étendu à performance (contrat des attentes, socle universel — cf. DECISIONS.md 2026-07-21). Aucun token modifié. 1.27.0 : token grid.item-min ajouté (pattern collection — largeur minimale d'un item de grille intrinsèque ; la grille de colonnes a trouvé son propriétaire, cf. DECISIONS.md 2026-07-21). 1.26.0 : index des principes étendu à cognitive-load (principe transversal compilé, chargé au socle universel du routeur — cf. DECISIONS.md 2026-07-21). Aucun token modifié. 1.25.1 : correction terminologique — le commentaire du cran motion.expressive/spring/celebration référençait encore « fondation E-motion », résidu antérieur à la reclassification 1.24.0 (E-motion est un langage). Aucun token modifié. 1.25.0 : équilibre Foundations / Languages / Principles ; Motion rejoint les langages, Accessibility / Adaptive / Laws deviennent des principes. Aucun token modifié. 1.24.0 : séparation structurelle Foundations / Languages ; Interaction, E-motion et Voice deviennent des langages de premier niveau. 1.23.0 : index étendu au Link et à Interaction / Adaptive Architecture. Historique complet : cf. DECISIONS.md
+version: "1.31.0" # 1.31.0 : tokens de la fondation TOUCH — target-min (24, plancher AA WCAG 2.5.8), target-comfortable (44, WCAG 2.5.5 AAA + Apple HIG 44 pt), target-spacing (8, Material). Nomme enfin le « 44px tactile » que scale.desktop-min citait sans le tokeniser ; le langage voisin gesture (comportemental) ne crée aucun token. Cf. TOUCH-UX/UI + GESTURE-UX/UI 1.0.0, DECISIONS.md 2026-07-25. 1.30.0 : tokens de la fondation OVERLAY — groupe `z-index` (sticky 100 · overlay 1000 · popover 1100 · toast 1200 · tooltip 1300, ordre par convergence) et `overlay.scrim` (voile modal, hors paires de contraste). Premier consommateur de la case réservée par ELEVATION (« échelle z-index et scrim ») et déléguée par ACCESSIBILITY (focus du « futur composant modal »). Cf. OVERLAY-UX/UI 1.0.0, DECISIONS.md 2026-07-24. 1.29.0 : tokens du shell applicatif — breakpoint.tablet (1024, off-canvas du rail de nav), breakpoint.desktop (1280, repli du rail d'outils), grid.rail-nav (280) et grid.rail-tools (320). Extension de la fondation grid (« Grille & layout ») au cadre multi-régions ; les DEUX régimes de contenu sont préservés, les paliers supplémentaires sont un fait de shell, pas de grille de contenu. Arbitrage Aurélien 2026-07-24 (breakpoint.tablet + priorité de repli) ; largeurs et 1280 proposés. Cf. GRID-UX/UI 1.2.0, DECISIONS.md 2026-07-24. 1.28.0 : index des principes étendu à performance (contrat des attentes, socle universel — cf. DECISIONS.md 2026-07-21). Aucun token modifié. 1.27.0 : token grid.item-min ajouté (pattern collection — largeur minimale d'un item de grille intrinsèque ; la grille de colonnes a trouvé son propriétaire, cf. DECISIONS.md 2026-07-21). 1.26.0 : index des principes étendu à cognitive-load (principe transversal compilé, chargé au socle universel du routeur — cf. DECISIONS.md 2026-07-21). Aucun token modifié. 1.25.1 : correction terminologique — le commentaire du cran motion.expressive/spring/celebration référençait encore « fondation E-motion », résidu antérieur à la reclassification 1.24.0 (E-motion est un langage). Aucun token modifié. 1.25.0 : équilibre Foundations / Languages / Principles ; Motion rejoint les langages, Accessibility / Adaptive / Laws deviennent des principes. Aucun token modifié. 1.24.0 : séparation structurelle Foundations / Languages ; Interaction, E-motion et Voice deviennent des langages de premier niveau. 1.23.0 : index étendu au Link et à Interaction / Adaptive Architecture. Historique complet : cf. DECISIONS.md
 description: "Design system de référence pour la base de documentation contextuelle des composants UI. Sert de source de vérité aux tokens abstraits utilisés dans les fichiers *-UI.md (BUTTON-UI.md, INPUT-UI.md, et les suivants)."
 colors:
   primary: "#4F46E5"
@@ -85,6 +85,8 @@ scale:
   desktop-min: "36px" # ajouté en 1.5.0 — hauteur interactive minimale sur desktop (cf. BUTTON-UI responsive) ; le pendant desktop du 44px tactile
 breakpoint:
   mobile: "480px" # ajouté en 1.5.0 — bascule mobile/desktop partagée (grille de cartes → 1 colonne, boutons primaires full-width)
+  tablet: "1024px" # ajouté en 1.29.0 (shell) — seuil du shell applicatif : sous ce point, le rail de navigation passe en off-canvas (mobile ET tablette). Palier de SHELL, pas de contenu : la colonne de contenu garde ses deux régimes (borné/plein). Cf. GRID-UX « Shell applicatif — régions ». Arbitrage Aurélien 2026-07-24.
+  desktop: "1280px" # ajouté en 1.29.0 (shell) — seuil d'apparition du rail d'outils (région secondaire) : il cède AVANT le rail de nav quand la largeur manque. Entre tablet et desktop, seuls nav + contenu tiennent ; le rail d'outils se replie en panneau invocable. Valeur calée sur rail-nav(280) + contenu utile(~680) + rail-tools(320). Proposé — ajustable.
 measure: # ajouté en 1.6.0 (fondation typographie)
   reading-max: "70ch" # mesure de lecture maximale du texte courant — dans la fourchette classique ~45-75 caractères/ligne ; un texte fluide sans max-width casse cette mesure sur grand écran (cf. TYPOGRAPHY-UX.md)
 radius: # renommé depuis "rounded" en 1.3.0 — les *-UI.md (et la prose de ce fichier) référencaient déjà radius.*, c'est le frontmatter qui était en décalage (F01)
@@ -99,6 +101,14 @@ elevation:
 media_ratio:
   landscape: "16 / 9"
   square: "1 / 1"
+z-index: # ajouté en 1.30.0 (fondation overlay) — ordre d'empilement des couches ; aucun z-index codé en dur, tout superposé référence un cran. Ordre établi par convergence (Bootstrap/Material/Microsoft) ; nombre de crans = arbitrage interne compact. Le scrim partage la couche `overlay` (rendu DERRIÈRE la surface par ordre DOM), pas un cran de plus.
+  sticky: "100" # couche collante DANS le flux : en-tête, rails sticky du shell
+  overlay: "1000" # superposé MODAL : scrim + surface (drawer, modale)
+  popover: "1100" # superposés NON-MODAUX ancrés (dropdown, menu, popover) — au-dessus d'un modal (menu ouvert depuis une modale)
+  toast: "1200" # notifications éphémères (toast) — au-dessus du contenu applicatif
+  tooltip: "1300" # libellé au survol/focus, jamais masqué — la couche la plus haute
+overlay: # ajouté en 1.30.0 (fondation overlay) — le voile d'un superposé modal. Ce N'EST PAS un rôle de COLOR (il ne porte pas de texte, n'entre dans aucune paire de contraste) : token fonctionnel propre à la fondation overlay.
+  scrim: "rgba(17, 24, 39, 0.5)" # voile neutre sombre (base text-primary #111827) à 50 %. Le consommateur peut densifier ce voile en mode sombre.
 border: # ajouté en 1.9.0 (fondation border) — le focus ring de bouton/input/card n'avait que sa couleur (color.accent) : largeur et écart étaient des déductions silencieuses
   focus-width: "2px" # largeur de l'anneau de focus — implémenté en outline, jamais en border (pas de layout shift) ; convention Atlassian (border.width.focused)
   focus-offset: "2px" # écart entre le composant et l'anneau — le ring s'AJOUTE à la bordure d'état, il ne la remplace pas (cf. BORDER-UX.md)
@@ -124,6 +134,12 @@ grid: # ajouté en 1.18.0 (fondation grid/layout) — largeurs de conteneur stru
   container-default: "1024px" # page de contenu ou d'app standard (convergence GOV.UK ~1020, Material window size classes)
   container-wide: "1440px" # dashboard, collection dense, tableau large (Carbon borne à 1584 en 16 colonnes)
   item-min: "256px" # ajouté en 1.27.0 (pattern collection) — largeur MINIMALE d'un item de grille intrinsèque (64 × la grille de base de 4px) : les colonnes émergent de repeat(auto-fill, minmax(min(100%, item-min), 1fr)), jamais d'un nombre par appareil. Cf. COLLECTION-UI.md, DECISIONS.md 2026-07-21.
+  rail-nav: "280px" # ajouté en 1.29.0 (shell) — largeur du rail de navigation (début) : logo + sélecteur de site + accordéons de liens. 70 × 4px. Proposé — ajustable.
+  rail-tools: "320px" # ajouté en 1.29.0 (shell) — largeur du rail d'outils (fin) : theming/playground + table des matières « sur cette page ». 80 × 4px. Proposé — ajustable.
+touch: # ajouté en 1.31.0 (fondation touch) — taille et atteinte des cibles tactiles ; le « 44px tactile » que scale.desktop-min citait est enfin nommé. Le doigt est imprécis (~9 mm) et masque sa cible : la zone tapable a une taille plancher, une taille confortable et un espacement minimal. Cf. TOUCH-UX/UI 1.0.0, DECISIONS.md 2026-07-25.
+  target-min: "24px" # plancher absolu d'une cible tactile — WCAG 2.5.8 (niveau AA). En dessous : exceptions inline/essentiel déclarées seulement.
+  target-comfortable: "44px" # cible confortable par défaut au doigt — convergence WCAG 2.5.5 (AAA) + Apple HIG (44 pt). Material vise 48 ; 44 = point de convergence WCAG/HIG. Le pendant tactile de scale.desktop-min (36).
+  target-spacing: "8px" # écart minimal entre deux cibles tactiles adjacentes (convergence Material 8dp). Non optionnel quand la densité force le plancher.
 components:
   button:
     reference: "BUTTON-UX.md (raisonnement) + BUTTON-UI.md (tokens)"
@@ -135,7 +151,7 @@ components:
     reference: "ALERT-UX.md (raisonnement) + ALERT-UI.md (tokens)"
   link:
     reference: "LINK-UX.md (navigation) + LINK-UI.md (tokens et états)"
-foundations: # 8 fondations documentées — matières et vocabulaires de construction
+foundations: # 9 fondations documentées — matières et vocabulaires de construction
   typography:
     reference: "TYPOGRAPHY-UX.md + TYPOGRAPHY-UI.md"
   color:
@@ -152,7 +168,9 @@ foundations: # 8 fondations documentées — matières et vocabulaires de constr
     reference: "RADIUS-UX.md + RADIUS-UI.md"
   iconography:
     reference: "ICONOGRAPHY-UX.md + ICONOGRAPHY-UI.md"
-languages: # 4 langages documentés — canaux par lesquels l'interface exprime du sens
+  touch:
+    reference: "TOUCH-UX.md + TOUCH-UI.md (taille et atteinte des cibles tactiles ; crée les tokens touch.* — target-min/comfortable/spacing)"
+languages: # 5 langages documentés — canaux par lesquels l'interface exprime du sens
   interaction:
     reference: "INTERACTION-UX.md + INTERACTION-UI.md (affordance : rôle avant style, sans nouveau token)"
   emotion:
@@ -161,6 +179,8 @@ languages: # 4 langages documentés — canaux par lesquels l'interface exprime 
     reference: "MOTION-UX.md + MOTION-UI.md (expression temporelle — feedback et continuité ; tokens résolus dans DESIGN.md)"
   voice:
     reference: "VOICE-UX.md + VOICE-UI.md (voix & ton — aucun token propre : référence typography.label / measure)"
+  gesture:
+    reference: "GESTURE-UX.md + GESTURE-UI.md (le geste comme raccourci jamais unique ; alternatives WCAG 2.5.1/2.5.7/2.5.4 ; aucun token propre — compose motion.* et touch.*)"
 principles: # 5 principes documentés — obligations et raisonnements qui encadrent toute décision
   accessibility:
     reference: "ACCESSIBILITY-UX.md (principe transversal UX-only — companion: none, aucun token ; compilé vers dist/RULES-accessibility.md et chargé par le routeur pour TOUTE intention)"

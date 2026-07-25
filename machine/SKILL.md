@@ -42,7 +42,7 @@ critère d'audit), confrontation qui **cite ses règles**, statut de frontière 
 
 ## Quand une règle manque
 
-- Sujet hors périmètre (modale, table, navigation, datepicker…) : **stoppe et remonte**, n'improvise pas à partir des règles voisines.
+- Sujet hors périmètre (modale, table, datepicker…) : **stoppe et remonte**, n'improvise pas à partir des règles voisines.
 - Décision de design non tranchée (style/tone, niveau de friction, wording, cas absent) :
   **stoppe, expose les options, attends l'arbitrage**. Les lignes `CONFIANCE` des RULES
   calibrent la vitesse de remontée (établi > convergence > cas isolé > non formalisé).

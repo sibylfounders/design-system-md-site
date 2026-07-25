@@ -1,48 +1,52 @@
 ---
 sujet: elevation
 type: fondation
-resume: "L'ombre dit la couche, jamais l'importance — repos à plat, raised au survol cliquable, overlay pour ce qui recouvre"
+resume: "Élévation & relief : l'ombre dit la couche — et le relief dit la nature (posé / creusé / plat, registre d'identité débrayable) ; repos à plat pour les surfaces, matrice posé/soulevé/enfoncé pour les objets"
 requires: []
-selon-contexte: ["motion (animation d'ombre en opacité, jamais de box-shadow interpolé)"]
+selon-contexte: ["motion (swaps d'ombre instantanés, jamais de box-shadow interpolé)", "border (l'arête du relief est une bordure réelle)", "interaction (test de matérialité fonctionnelle)"]
 ---
-# RULES — Elevation (compilé, condensé)
+# RULES — Elevation & Relief (compilé, condensé)
 
-> Généré depuis `foundations/elevation/ELEVATION-UX.md` (v1.1.0) et `ELEVATION-UI.md` (v1.1.0). Règles condensées pour le build — la source fait autorité. Ne pas éditer à la main. Tokens : `dist/tokens.yaml`.
+> Généré depuis `foundations/elevation/ELEVATION-UX.md` (v2.0.0) et `ELEVATION-UI.md` (v2.0.0). Règles condensées pour le build — la source fait autorité. Ne pas éditer à la main. Tokens : `dist/tokens.yaml`.
 
 ## Nature
-- Fondation. **Règle cardinale : l'élévation dit la couche, jamais l'importance.**
-- Trois niveaux = les trois couches du système : à plat (dans le flux) / soulevé (prêt à répondre) / au-dessus du flux.
+- Fondation. **Deux règles cardinales : l'ombre dit la couche, jamais l'importance — le relief dit la nature, jamais l'importance.**
+- Trois niveaux d'ombre = les trois couches : à plat / soulevé / au-dessus du flux. Le relief n'ajoute AUCUN niveau : il compose ombre + arête (bordure) + liseré.
 
-## Application
-| Token | Autorisé | Interdit |
-|---|---|---|
-| `elevation.none` | l'état de repos de TOUTE surface | — |
-| `elevation.raised` | retour de survol des surfaces **cliquables** uniquement (card clickable) | repos ; surface statique ; cumul avec surface-contrast |
-| `elevation.overlay` | composants superposés — AUCUN n'existe : provisionné | tout usage dans le flux |
+## Grammaire de relief (registre d'identité, DÉBRAYABLE — parti pris, jamais un critère d'audit d'hôte)
+- À la création de tout composant, classer chaque surface :
+  - **POSÉ** = objet actionnable ou couche flottante (bouton et dérivés, toast) : arête sombre `mix(tone, noir 38%)` + liseré interne **en dégradé** (clair EN HAUT `mix(tone, blanc ~40%)` fondant vers l'objet — jamais un anneau uniforme) + `elevation.raised` AU REPOS.
+  - **CREUSÉ** = réceptacle (input) : fond `background`, ombre interne haute, double filet — le creux dit « on me remplit ».
+  - **PLAT** = contenu (alert, texte, ghost, statique, skeleton) : rien — l'absence est la règle.
+- **Le relief suit la FONCTION, jamais la décoration** (test des 5 questions d'INTERACTION).
+- **Matrice d'états des posés** : défaut = posé (raised) · survol = SOULEVÉ (`overlay` + fond ÉCLAIRCI `mix(tone, blanc ~12%)` — la métaphore prime sur la convention state-layer) · appui = ENFONCÉ (ombre interne + fond assombri `mix(tone, noir ~20%)` + course 0,5 px).
+- **Sombre** : mêmes directions ; l'enfoncé se dérive VERS LE NOIR — jamais via le token de survol (qui s'éclaircit en sombre → physique inversée) ; liserés dans la gamme du tone, jamais blanc pur ; ombres internes renforcées.
+- **Une seule source de lumière (le haut), pour tout l'écran.**
 
-- **Le repos est à plat.** Le containment passe par la bordure ou le fond, jamais par l'ombre de repos. Une ombre généralisée n'afforde plus rien.
-- Ombre sur surface statique = affordance mensongère (clic dans le vide) : interdit.
-- **Mise en avant ≠ élévation** : `surface-contrast` met en avant par le fond, sans ombre (non-cumul).
-- Bouton, input, alert : AUCUNE élévation, à aucun état — le feedback passe par les state layers, décision explicite.
-- Ombres teintées `text-primary`, jamais noir pur ; niveaux distincts par la portée, pas l'opacité seule.
+## Surfaces (doctrine conservée, les deux registres)
+- **Le repos d'une SURFACE est à plat.** `elevation.raised` = retour de survol des surfaces **cliquables** uniquement (card clickable) — en registre relief, arête + liseré vivent sur la couche de survol et disparaissent avec elle. Surface statique : jamais de réaction (affordance mensongère).
+- Mise en avant ≠ élévation : `surface-contrast` sans ombre (non-cumul). Skeleton jamais élevé.
+- `elevation.overlay` : composants superposés (toast au repos — c'est sa couche).
 
-## Transitions
-- repos ↔ raised : `motion.fast` + `motion.ease-out` ; instantané sous `prefers-reduced-motion`.
-- Jamais de box-shadow interpolé — ombre pré-rendue sur pseudo-élément, animée en opacité (cf. RULES-motion).
+## Techniques
+- Liseré = anneau 1 px par pseudo + `mask-composite: exclude` (un box-shadow ne dégrade pas) ; états via custom property.
+- **Jamais de box-shadow interpolé** : swaps d'ombre INSTANTANÉS ; seules les couleurs transitionnent ; reduced-motion = tout instantané.
+- Sans bordure structurelle (métrique de crans) : arête en `inset 0 0 0 1px`, liseré en pseudo décalé de 1 px.
+- Ombres teintées `text-primary`, jamais noir pur ; niveaux distincts par la portée. Valeurs dépendantes du thème (à re-thématiser comme les couleurs).
 
-## Ce que l'ombre ne garantit pas
-- **Jamais le seul signal** : les box-shadow disparaissent en forced-colors — bordure, focus ring et sémantique doivent suffire.
-- **Dark mode non couvert** (décision) — convention notée : surfaces éclaircies avec la hauteur.
-- **Valeurs dépendantes du thème (1.1.0)** : `elevation.*` encode une ombre pour **fond clair** (teinte ~10 %) — quasi invisible sur fond sombre. Un thème doit la **redéfinir** comme les couleurs, sinon on croit avoir une ombre qu'on n'a pas (angle mort invisible en thème clair). Ce ne sont pas des constantes.
-- **Pas d'échelle z-index** : naîtra avec le premier consommateur d'overlay. Si un composant superposé doit être généré : STOP, remonter.
+## Ce que le relief ne garantit pas
+- **Jamais le seul signal** : en forced-colors, ombres et liserés disparaissent — l'arête (bordure réelle), le focus ring et la sémantique doivent suffire.
+- **Pas d'échelle z-index** : naîtra avec le premier consommateur d'overlay modal. STOP et remonter.
 
 ## Risque
 | Cas | Risque | Sévérité |
 |---|---|---|
-| Ombre de repos généralisée | Signal d'affordance annulé | Élevée |
-| Ombre sur surface statique | Clic dans le vide | Élevée |
-| Élévation seule porteuse d'info | Perdue en forced-colors | Élevée |
-| Niveaux indiscernables | Hiérarchie spatiale illisible | Moyenne |
+| Relief sur surface statique | Affordance mensongère | Élevée |
+| Relief généralisé aux surfaces | Signal annulé — skeuomorphisme | Élevée |
+| Relief seul porteur d'info | Perdu en forced-colors | Élevée |
+| Enfoncé dérivé du token hover en sombre | Physique inversée (l'objet monte à l'appui) | Élevée |
+| Liseré uniforme / blanc pur en sombre | Lumière incohérente | Moyenne |
+| Box-shadow interpolé | Paint coûteux | Moyenne |
 | Cumul ombre + surface-contrast | Vocabulaires brouillés | Moyenne |
 
-CONFIANCE : échelle courte sémantique et repos-à-plat = établi par convergence (Atlassian, Carbon — parti pris le plus proche, Material 3 tonal). Dark mode différé = décision interne datée 2026-07-11.
+CONFIANCE : échelle courte et repos-à-plat des surfaces = établi (Atlassian, Carbon, Material 3) ; coût des signifiants faibles du flat = établi (NN/g) ; grammaire posé/creusé/plat et physique lumière-du-haut = **parti pris d'identité daté (2026-07-23), débrayable**, éprouvé dans l'implémentation de référence (atelier DS-UI) — à éprouver par tests utilisateurs. En audit d'hôte : seule l'affordance mensongère fonde une non-conformité, jamais l'absence de relief.

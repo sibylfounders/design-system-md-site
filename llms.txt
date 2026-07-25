@@ -11,28 +11,35 @@
 - machine/tokens.css
 
 ## Règles par sujet
+- machine/RULES-accessibility.md — principe accessibility
+- machine/RULES-adaptive.md — principe adaptive
+- machine/RULES-cognitive-load.md — principe cognitive-load
+- machine/RULES-performance.md — principe performance
+- machine/RULES-emotion.md — langage emotion
+- machine/RULES-gesture.md — langage gesture
+- machine/RULES-interaction.md — langage interaction
+- machine/RULES-motion.md — langage motion
+- machine/RULES-voice.md — langage voice
 - machine/RULES-border.md — fondation border
 - machine/RULES-color.md — fondation color
 - machine/RULES-elevation.md — fondation elevation
 - machine/RULES-grid.md — fondation grid
 - machine/RULES-iconography.md — fondation iconography
+- machine/RULES-overlay.md — fondation overlay
 - machine/RULES-radius.md — fondation radius
 - machine/RULES-spacing.md — fondation spacing
+- machine/RULES-touch.md — fondation touch
 - machine/RULES-typography.md — fondation typography
-- machine/RULES-emotion.md — langage emotion
-- machine/RULES-interaction.md — langage interaction
-- machine/RULES-motion.md — langage motion
-- machine/RULES-voice.md — langage voice
-- machine/RULES-accessibility.md — principe accessibility
-- machine/RULES-adaptive.md — principe adaptive
-- machine/RULES-cognitive-load.md — principe cognitive-load
-- machine/RULES-performance.md — principe performance
+- machine/RULES-accordion.md — composant accordion
 - machine/RULES-alert.md — composant alert
 - machine/RULES-button.md — composant button
 - machine/RULES-card.md — composant card
 - machine/RULES-input.md — composant input
 - machine/RULES-link.md — composant link
+- machine/RULES-select.md — composant select
+- machine/RULES-switch.md — composant switch
 - machine/RULES-toast.md — composant toast
 - machine/RULES-collection.md — pattern collection
 - machine/RULES-form.md — pattern form
+- machine/RULES-navigation.md — pattern navigation
 - machine/RULES-creation-compte.md — flow creation-compte
